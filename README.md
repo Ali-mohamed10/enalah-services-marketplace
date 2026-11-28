@@ -22,16 +22,15 @@ Organizations and nonprofits frequently need specialized administrative, account
 
 ---
 
+<!--
 ## Project Screenshots
 
-> Screenshots are omitted from this repository to ensure no production user profiles, private messages, or financial records are exposed.  
+> Screenshots are omitted from this repository to ensure no production user profiles, private messages, or financial records are exposed.
 > To add sanitized screenshots for your portfolio:
 > 1. Capture screenshots using seeded or anonymized test data only.
 > 2. Store them under `docs/screenshots/` (e.g., `home.png`, `category.png`, `service-details.png`).
 > 3. Embed them here using relative Markdown image links.
-
----
-
+-->
 ## Key Features
 
 - **Multi-Vendor Marketplace:** Dual-role accounts (buyers and sellers) with public profile pages (`/user/:username`), ratings, and portfolio listings.
