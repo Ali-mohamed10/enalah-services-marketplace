@@ -200,7 +200,7 @@ Never commit `.env` files or prefix private server credentials with `VITE_`.
 
 ## Author
 
-**Ali Mohamed** — Frontend Developer  
+**Ali Mohamed** — Full-stack Developer  
 Portfolio: [https://ali-dev400.vercel.app/](https://ali-dev400.vercel.app/)
 
 ---
