@@ -1,0 +1,2093 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+        http://www.google.com/schemas/sitemap-image/1.1
+        http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+  <url>
+    <loc>https://enalink.sa/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/about</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/categories</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/community</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/faqs</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/missing-services</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/contact</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/complaints-suggestions</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/all-services</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/admin-services</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/hr-services</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/finance-accounting</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/legal-governance</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/marketing-media</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/tech-info</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/training-capacity</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/logistics-support</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/financial-sustainability</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/e-services</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/project-management</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/privacy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/terms</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/copyright</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/refund-policy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/shipping-policy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/complaints-policy</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/buy-administrative-services-guarantee-guide</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/seller-guide-publish-successful-service</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/administrative-outsourcing-vs-hiring-guide</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/feasibility-study-guide-saudi-startups</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/essential-government-e-services-saudi-enterprises</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/build-startup-organizational-structure-guide</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/essential-commercial-contracts-saudi-companies</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/qiwa-platform-guide-saudi-enterprises</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/tender-specifications-rfp-preparation-guide</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/write-compelling-service-title-description</loc>
+    <lastmod>2026-09-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/npo-establishment-services-saudi-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/hire-remote-accountant-saudi-companies-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/saudi-vat-zakat-filing-compliance-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/government-outsourcing-esnad-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/npo-fundraising-grant-proposal-writing-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/npo-governance-compliance-standards-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/blog/saudi-freelance-license-wathiqa-guide</loc>
+    <lastmod>2026-09-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/0UvFl2fslElLmwLsbV3S</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F0UvFl2fslElLmwLsbV3S%2Fcover.webp?alt=media&amp;v=1790687422987</image:loc>
+      <image:title>تأسيس جمعية أهلية </image:title>
+      <image:caption>مساعدة من يرغب في تأسيس جمعية أهلية ورفع الطلب على منصة نوى وإعداد نموذج خطة العمل</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/1BhNdv8uMPIVoikK4sGW</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F1BhNdv8uMPIVoikK4sGW%2Fcover.webp?alt=media&amp;v=1790687423303</image:loc>
+      <image:title>تفعيل ناجز أعمال للمنشآت والجمعيات</image:title>
+      <image:caption>خدمة تفعيل ناجز أعمال للمنشآت والجمعيات، وتشمل مراجعة المتطلبات وتجهيز البيانات ومتابعة الطلب حتى استكمال الإجراءات.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/1MvluqDEsDFSQcfcM9Ri</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F1MvluqDEsDFSQcfcM9Ri%2Fcover.webp?alt=media&amp;v=1790687423683</image:loc>
+      <image:title>تطوير  القيادات و أعضاء مجلس الإدارة و الكادر الإداري ( تبدأ من 1000 ريال )</image:title>
+      <image:caption>( التدريب والتطوير ) تتضمن - إدارة المشاريع - خدمة المستفيدين - الحوكمة - العمل التطوعي - القيادة والإشراف - إدارة الوقت - إعداد خطة تدريب سنوية لجمعيتك</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/29TE8rSohEqfMuCiwuNr</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F29TE8rSohEqfMuCiwuNr%2Fcover.webp?alt=media&amp;v=1790687425008</image:loc>
+      <image:title>تأسيس الجمعيات الأهلية والحاضنات المؤسسية وفق معايير المركز الوطني</image:title>
+      <image:caption>خدمة متكاملة مخصصة للمؤسسين والجهات الراغبة في تأسيس جمعيات أهلية جديدة أو بناء حاضنات تنموية متخصصة تمكّن الجمعيات الناشئة. تشمل الخدمة: التأسيس الهيكلي والقانوني: صياغة اللائحة الأساسية والأهداف الت</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/2WRmJXczu2x0hyNt3IR9</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F2WRmJXczu2x0hyNt3IR9%2Fcover.webp?alt=media&amp;v=1790687423958</image:loc>
+      <image:title>إعداد العرض الفني والعرض المالي للمشاريع الكبيرة(بداية من 2000)</image:title>
+      <image:caption>خدمة إعداد وتجهيز العرض المالي والفني نساعدك على تقديم مشروعك أو خدمتك بشكل احترافي ومقنع من خلال إعداد العرض الفني والعرض المالي بما يتوافق مع متطلبات الجهات الحكومية</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/4Aniq9UiKUXj7qyUbSYT</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F4Aniq9UiKUXj7qyUbSYT%2Fcover.webp?alt=media&amp;v=1790687422524</image:loc>
+      <image:title>رخصة قيادة</image:title>
+      <image:caption>حجز موعد لإصدار رخصة القيادة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/6IKJzSPrVTUZEYnDookq</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F6IKJzSPrVTUZEYnDookq%2Fcover.webp?alt=media&amp;v=1790687425654</image:loc>
+      <image:title>مشاريع إحسان وصندوق دعم الجمعيات </image:title>
+      <image:caption>تنفيذ وإقفال مشاريع منصة إحسان وصندوق دعم الجمعيات من التنفيذ وحتى الإقفال مع مراعات جميع المتطلبات الأساسية وبمعاير الإقفال المعتمدة للخدمة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/6cIJSGryUaONw5oyTwR7</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F6cIJSGryUaONw5oyTwR7%2Fcover.webp?alt=media&amp;v=1790687427200</image:loc>
+      <image:title>استشارة لإدارة حملات المؤثرين</image:title>
+      <image:caption>خدمة إدارة حملات المؤثرين تهدف إلى تعزيز الوعي وزيادة ثقة العملاء، من خلال التعاون مع مؤثرين مناسبين لك، وصناعة محتوى مؤثر يعكس الجودة، مع إدارة دقيقة للحملة لضمان تحقيق نتائج ملموسة.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/6gGf6QNSIQGKmazUWHNu</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F6gGf6QNSIQGKmazUWHNu%2Fcover.webp?alt=media&amp;v=1790687426135</image:loc>
+      <image:title>مشاريع إحسان </image:title>
+      <image:caption>إنجاز وإقفال مشاريع منصة إحسان باحترافية وكفاءة.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/74s1mgcGVFClFdzYsb8q</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F74s1mgcGVFClFdzYsb8q%2Fcover.webp?alt=media&amp;v=1790687426564</image:loc>
+      <image:title>تدريب شخصي للعمل الحر</image:title>
+      <image:caption>تدريب شخصي للعمل الحر خدمة تدريب واستشارات فردية مخصصة لمساعدتك على دخول مجال العمل الحر باحتراف، بدءًا من اختيار التخصص المناسب، وبناء الملف الشخصي، وتجهيز معرض الأعمال، والتسجيل في المنصات، وكتابة ا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/7ai8LOlFumBORnYaHQMY</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F7ai8LOlFumBORnYaHQMY%2Fcover.webp?alt=media&amp;v=1790687426081</image:loc>
+      <image:title>خدمة الإدارة البصرية الشهرية لمنصات التواصل الاجتماعي</image:title>
+      <image:caption>إدارة وتصميم المحتوى البصري لـ 5 منصات (X، تيك توك، انستقرام، لينكد إن، وسناب شات) لمدة 30 يوماً. تشمل الخدمة صناعة هوية بصرية موحدة ومنشورات احترافية تحترم طبيعة جمهور كل منصة، مع التركيز على الجودة </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/8jCGB43cffJk0VxbuLNA</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F8jCGB43cffJk0VxbuLNA%2Fcover.webp?alt=media&amp;v=1790687426503</image:loc>
+      <image:title>فحص وتحليل مجاني لأداء موقعك في محركات البحث (SEO Quick Audit)</image:title>
+      <image:caption>هل يتواجد موقعك في الصفحة الأولى؟ نقدم لك فحص سريع لموقعك الإلكتروني لاكتشاف الأخطاء التقنية التي تمنعك من الظهور أمام عملائك. سنقوم بتحليل أداء الموقع وإعطائك نصائح مباشرة وقابلة للتنفيذ لتحسين ترتيب</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/98zSYy6tBUacNiaknwxI</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2F98zSYy6tBUacNiaknwxI%2Fcover.webp?alt=media&amp;v=1790687427474</image:loc>
+      <image:title>خدمات ضريبة القيمة المضافة </image:title>
+      <image:caption>خدمة الاسترداد الضريبي للمنشآت هي حل متكامل يهدف إلى مراجعة وتحليل جميع العمليات المالية المتعلقة بضريبة القيمة المضافة، لاكتشاف فرص الاسترداد غير المستغلة واسترجاع المبالغ المستحقة بكفاءة عالية. نقوم</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/AXrKT2wMneVBT55dtgHn</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FAXrKT2wMneVBT55dtgHn%2Fcover.webp?alt=media&amp;v=1790687432597</image:loc>
+      <image:title>تقييم الحوكمة، الامتثال، والرقابة الداخلية</image:title>
+      <image:caption>تُقدّم الخدمة بواسطة مقيم حوكمة معتمد ومسؤول التزام مرخص لتهيئة الجمعيات للحصول على درجات أعلى في مؤشر الامتثال الوطني التقييم الشامل والتحليل: إجراء فحص شامل للسياسات الحالية وتحديد الفجوات وفق معايي</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/AmSeYJn84oP00J8Wjs8U</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FAmSeYJn84oP00J8Wjs8U%2Fcover.webp?alt=media&amp;v=1790687430728</image:loc>
+      <image:title>محاسب عن بُعد لإدارة الحسابات وإعداد التقارير الشهرية وضريبة القيمة المضافة</image:title>
+      <image:caption>هل تبحث عن محاسب عن بُعد لتنظيم حسابات منشأتك؟ أقدم خدمات محاسبية تشمل: تسجيل قيود اليومية. متابعة المبيعات والمشتريات. إدارة المخزون. إعداد التقارير المالية الشهرية. مطابقة البنوك والصندوق. متابعة ال</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/AwYa6gv6ABnlIaavRKr8</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FAwYa6gv6ABnlIaavRKr8%2Fcover.webp?alt=media&amp;v=1790687429972</image:loc>
+      <image:title>خدمات المحاسبة</image:title>
+      <image:caption>إعداد القوائم المالية ، حصر المعاملات المالية والفواتير ، اعداد التقارير الربعية ، الاسترداد الضريبي ، إنشاء القيود المحاسبية ، مراجعة وقراءة القوائم المالية وغيرها</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/B6zZZiPlbPXmEnt9I1MH</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FB6zZZiPlbPXmEnt9I1MH%2Fcover.webp?alt=media&amp;v=1790687430570</image:loc>
+      <image:title>نقل المعرفة في الإسناد الحكومي </image:title>
+      <image:caption>نقوم بتدريب وتأهيل موظف الجمعية في الإسناد الحكومي مدة البرنامج/ شهر</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/BJv2bgwe4xSnOPgGJU3k</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FBJv2bgwe4xSnOPgGJU3k%2Fcover.webp?alt=media&amp;v=1790687431794</image:loc>
+      <image:title>اعداد دراسات الجدوى الاقتصادية للمشاريع الصغيرة و المتوسطة</image:title>
+      <image:caption>القيام باعداد دراسة جدوى اقتصادية مفصلة للمشاريع الصغيرة و المتوسطة تشمل الجوانب المالية والفنية والتسويقية والتنظيمية و القانونية للمشروع بناء على المعلومات و البيانات و الاحصاءات الواردة لنا من صاحب</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/C8lwcGbiVmyifzYsRPJW</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FC8lwcGbiVmyifzYsRPJW%2Fcover.webp?alt=media&amp;v=1790687434376</image:loc>
+      <image:title>تحديث صورة الهوية</image:title>
+      <image:caption>تغيير الصورة الشخصية في الهوية الوطنية بأخرى أفضل</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/CWfXaCuxD0zGTPCFrat3</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FCWfXaCuxD0zGTPCFrat3%2Fcover.webp?alt=media&amp;v=1790687438981</image:loc>
+      <image:title>إصدار تصريح متجر إلكتروني للجمعيات الخيرية</image:title>
+      <image:caption>خدمة إصدار متجر إلكتروني للجمعيات غير الربحية، تشمل المتطلبات ومتابعة الإجراءات حتى إطلاقه بشكل سريع وجاهز</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/CmEn0frrcJBE9EU2Gfqc</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FCmEn0frrcJBE9EU2Gfqc%2Fcover.webp?alt=media&amp;v=1790687437062</image:loc>
+      <image:title>هندسة مشاريع القطاع غير الربحي ورفعها للجهات الداعمة</image:title>
+      <image:caption>أقدّم خدمة متخصصة في هندسة وتصميم المشاريع والمبادرات للقطاع غير الربحي، وتحويلها إلى ملفات احترافية جاهزة للتمويل والمنافسة والاعتماد وفق المعايير المعتمدة في المملكة. قمت بإعداد أكثر من 150 مشروعًا </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/DPf3hunAsk2v3njVgs5e</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FDPf3hunAsk2v3njVgs5e%2Fcover.webp?alt=media&amp;v=1790687441442</image:loc>
+      <image:title>خدمة استشارة مالية + ضريبة</image:title>
+      <image:caption>خدمة استشارة مالية وضريبية احترافية تمنحك تحليل شامل، حلول عملية، تقليل المخاطر، تحسين السيولة، وخطة واضحة مع دعم مباشر لضمان الالتزام وتحقيق أفضل كفاءة مالية</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/DVVoPDOItFoVWMnN20kJ</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FDVVoPDOItFoVWMnN20kJ%2Fcover.webp?alt=media&amp;v=1790687441746</image:loc>
+      <image:title>تصميم منشور إبداعي (واحد) لمواقع التواصل الاجتماعي</image:title>
+      <image:caption>تصميم منشور واحد (Post) مخصص لمنصة واحدة من اختيارك (انستقرام، X، لينكد إن). التصميم يُبنى من الصفر ليتناسب مع هويتك البصرية (ألوانك وشعارك) ويخدم الرسالة التي تود إيصالها لجمهورك بوضوح.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/DozyZR8ada9cBa1pQJ0h</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FDozyZR8ada9cBa1pQJ0h%2Fcover.webp?alt=media&amp;v=1790687439513</image:loc>
+      <image:title> والتسويق والوساطة العقاري وعقود الايجارات والاستشارات العقارية </image:title>
+      <image:caption>الوساطة والتسويق العقاري وعقود الايجارات .</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/EqwnKDtnko069hpparRi</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FEqwnKDtnko069hpparRi%2Fcover.webp?alt=media&amp;v=1790687446002</image:loc>
+      <image:title>مراجعة القيود اليومية ( الشهري )</image:title>
+      <image:caption>خدمة مراجعة القيود اليومية هي حل احترافي موجه لأصحاب الأعمال والجمعيات والمحاسبين الراغبين في ضمان دقة وسلامة تسجيل العمليات المالية. نقوم بفحص القيود اليومية بشكل منهجي للتأكد من توافقها مع المعايير </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/FHLrfIYNQfFyscpluNyH</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FFHLrfIYNQfFyscpluNyH%2Fcover.webp?alt=media&amp;v=1790687448335</image:loc>
+      <image:title>إعداد وصياغة العقود بمختلف أنواعها خاصة أو بين الجهات الاعتبارية أو مراجعتها </image:title>
+      <image:caption>عملية قانونية فنية تهدف لتوثيق الاتفاقيات، وتحديد حقوق والتزامات الأطراف بوضوح لضمان النزاهة والامتثال للأنظمة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/GfUzuylRLofIt4C1iV14</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FGfUzuylRLofIt4C1iV14%2Fcover.webp?alt=media&amp;v=1790687446101</image:loc>
+      <image:title>تحسين محركات البحث (SEO)</image:title>
+      <image:caption>نقدم خدمات متكاملة في تحسين محركات البحث (SEO) لرفع ترتيب موقعك في نتائج Google، وزيادة ظهورك أمام العملاء المستهدفين. نعمل على تحليل السوق والكلمات المفتاحية، وتحسين المحتوى والبنية التقنية للموقع، ب</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/HxMnrUB8sDgxEY97YPPL</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FHxMnrUB8sDgxEY97YPPL%2Fcover.webp?alt=media&amp;v=1790687450546</image:loc>
+      <image:title>سوف ادير البنية التحتية لشركتك </image:title>
+      <image:caption>تركيب الآلات والمعدات الصناعية تشييد المبانى تركيب الشبكات التنظيف العام للمبانى</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/J3UD77KmQ7xcnvRFKrUs</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FJ3UD77KmQ7xcnvRFKrUs%2Fcover.webp?alt=media&amp;v=1790687453677</image:loc>
+      <image:title>اعداد التقارير المالية الشهرية للمؤسسات والمحلات عن بعد</image:title>
+      <image:caption>ذا كنت صاحب مؤسسة أو محل أو مطعم وتحتاج إلى متابعة أداء نشاطك، فأنا أقدم خدمة إعداد التقارير المالية الشهرية باحترافية لمساعدتك على اتخاذ القرارات الصحيحة. تشمل الخدمة: إعداد قائمة الدخل. إعداد الميزا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/JGPxOx11FY1jRBHTKU0K</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FJGPxOx11FY1jRBHTKU0K%2Fcover.webp?alt=media&amp;v=1790687451501</image:loc>
+      <image:title>الحوكمة والامتثال المؤسسي للجمعيات والشركات</image:title>
+      <image:caption>خدمة متكاملة تهدف إلى رفع تصنيف وتقييم الجمعية وفق معايير المركز الوطني لتنمية القطاع غير الربحي (معيار الامتثال والالتزام، معيار الشفافية والإفصاح، ومعيار السلامة المالية). نساعدك في بناء وتوثيق السي</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/JtESv3Kiqp9Hg0QdPADt</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FJtESv3Kiqp9Hg0QdPADt%2Fcover.webp?alt=media&amp;v=1790687451344</image:loc>
+      <image:title>مراجعة الحسابات واعداد القوائم المالية</image:title>
+      <image:caption>اعداد القوائم المالية ومراجعة الحسابات مع فريق متخصص</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/KeRW6v5MRK5MPxIzZxBx</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FKeRW6v5MRK5MPxIzZxBx%2Fcover.webp?alt=media&amp;v=1790687456745</image:loc>
+      <image:title>ملف محاسبي احترافي </image:title>
+      <image:caption>اقدم لكم ملف محاسبي احترافي يتضمن : الرواتب العهد الايجارات المصاريف التشغيلية دقيق جدا وجاهز يعطيك داشبورد مفصل</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/KfLq9SmOoH9bmkOBWSm5</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FKfLq9SmOoH9bmkOBWSm5%2Fcover.webp?alt=media&amp;v=1790687454758</image:loc>
+      <image:title>تشخيص المشكلة الإدارية وتحديد الأولويات والتوصيات العملية</image:title>
+      <image:caption>إذا كانت لديك مشكلة إدارية أو تنظيمية غير واضحة تمامًا، أو توجد ملاحظات على الأداء، أو تعثر في التنفيذ، أو تداخل في الأدوار، أو ضعف في المتابعة، فهذه الخدمة تساعدك على تشخيص المشكلة بصورة مهنية وتحديد</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/Kfg7kkra4MHqI2WS6rxH</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FKfg7kkra4MHqI2WS6rxH%2Fcover.webp?alt=media&amp;v=1790687454549</image:loc>
+      <image:title>تصميم الهيكل التنظيمي ( تبدأ بسعر 500 ريال حسب حجم العمل )</image:title>
+      <image:caption>( تصميم الهيكل التنظيمي بما يناسب طبيعة الجمعية وحجمها ) تتضمن - تحليل الوضع الحالي للجمعية - تحديد الإدارات والأقسام المناسبة - صياغة الهيكل التنظيمي الرسمي - مواءمة الهيكل مع متطلبات الحوكمة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/LdIeDJXwtw0rNY1jPxgK</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FLdIeDJXwtw0rNY1jPxgK%2Fcover.webp?alt=media&amp;v=1790687456215</image:loc>
+      <image:title>إعداد الخطة التنفيذية والتشغيلية ومتابعة تنفيذها والإشراف عليها</image:title>
+      <image:caption>إعداد الخطة التنفيذية والتشغيلية ومتابعة تنفيذها والإشراف عليها (لمدة عام)</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/LiBKzbWvrTW0lZGVjFZC</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FLiBKzbWvrTW0lZGVjFZC%2Fcover.webp?alt=media&amp;v=1790687461352</image:loc>
+      <image:title>خدمة إصدار الوكالات الإلكترونية للجمعيات عبر ناجز، لجميع أنواع الوكالات</image:title>
+      <image:caption>إصدار جميع أنواع الوكالات الإلكترونية للجمعيات عبر ناجز، مع مراجعة المتطلبات وتجهيز البيانات ومتابعة الطلب حتى اكتمال الإجراءات.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/MR9euYrkBIymj1m7wqaC</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FMR9euYrkBIymj1m7wqaC%2Fcover.webp?alt=media&amp;v=1790687459321</image:loc>
+      <image:title>إعداد العرض الفني والمالي للعقارات ( منصة إنتفـاع )</image:title>
+      <image:caption>نقدّم لك خدمة متكاملة لإعداد عروض العقارات بشكل احترافي، تشمل: • الجانب الفني: معلومات مفصّلة عن العقار، صور، مخططات، وحالة الموقع. • الجانب المالي: دراسة جدوى، التكاليف، الإيرادات المتوقعة، وتحليل ال</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/NSLFVd1zIQestRxGEfe2</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FNSLFVd1zIQestRxGEfe2%2Fcover.webp?alt=media&amp;v=1790687461704</image:loc>
+      <image:title>كتابة وصياغة السياسات واللوائح للجمعيات</image:title>
+      <image:caption>نساعد الجمعيات في تصميم وصياغة السياسات وفق توجه كل جمعية - تتضمن خطة العمل لا يزيد عن 30 سياسة ولائحة كحد اقصى - يتم العمل على السياسات التالية (لائحة وإجراءات التعاقد والمشتريات - لائحة لجنة الاستثم</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/NeHocDPsbA2FJi7cKJ94</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FNeHocDPsbA2FJi7cKJ94%2Fcover.webp?alt=media&amp;v=1790687458949</image:loc>
+      <image:title>باقة &quot;الانطلاقة الاحترافية&quot; (إدارة منصة واحدة)</image:title>
+      <image:caption>تصميم المحتوى البصري لمنصة واحدة من اختيارك لمدة شهر كامل. نركز في هذه الباقة على تقديم تصاميم عصرية تعكس هوية مشروعك وتساعدك على بناء حضور قوي ومستمر أمام جمهورك.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/NfFKIn2TMsf7HDwQxSMH</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FNfFKIn2TMsf7HDwQxSMH%2Fcover.webp?alt=media&amp;v=1790687459553</image:loc>
+      <image:title>خدمة هندسة وإدارة حملات البريد الإلكتروني (تواصل مستهدف ودوري)</image:title>
+      <image:caption>أقدم لك خدمة متكاملة لهندسة وإدارة حملات البريد الإلكتروني بشكل دوري (يومي/أسبوعي). لا أكتفي بإرسال الرسائل، بل أقوم بصياغة المحتوى التسويقي الجذاب وتصميمه بصرياً بما يتوافق مع نشاطك ، مع استهداف دقيق</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/ODqUP64mc0ebDw6JpBRC</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FODqUP64mc0ebDw6JpBRC%2Fcover.webp?alt=media&amp;v=1790687467732</image:loc>
+      <image:title>خدمة المحاسبة المالية، التدقيق والرقابة والمراجعة القانونية</image:title>
+      <image:caption>اسم الخدمة: خدمة المحاسبة المالية، التدقيق والرقابة والمراجعة القانونية ​القسم / التصنيف: الخدمات المالية والمحاسبية / الامتثال والتدقيق ​وصف الخدمة: حلول مالية ورقابية متكاملة تضمن دقة السجلات المحاس</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/OlJR9fINk4leTad6bUvv</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FOlJR9fINk4leTad6bUvv%2Fcover.webp?alt=media&amp;v=1790687464039</image:loc>
+      <image:title>تصميم صور و ادارة حسابات التواصل الاجتماعي</image:title>
+      <image:caption>اقوم بادارة حسابات التواصل الاجتماعي للجهات بعقد شهري مع تصميم ٣٠ صورة لكل يوم صورة على حسب طلب الجهة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/PFLMiX69DeCizZQPxX8P</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FPFLMiX69DeCizZQPxX8P%2Fcover.webp?alt=media&amp;v=1790687468264</image:loc>
+      <image:title>خدمة صياغة العقود وإدارة القضايا التجارية والحلول الجوهرية والنزاعات التجارية</image:title>
+      <image:caption>اسم الخدمة: خدمة صياغة العقود وإدارة القضايا والنزاعات التجارية ​القسم / التصنيف: الاستشارات القانونية والامتثال التجاري ​وصف الخدمة: خدمة قانونية متخصصة لحماية الحقوق والمصالح التجارية للشركات، المؤس</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/PXuuV8eLcXEVr5nBzutJ</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FPXuuV8eLcXEVr5nBzutJ%2Fcover.webp?alt=media&amp;v=1790687468097</image:loc>
+      <image:title>خدمة تقييم ضريبي أولي</image:title>
+      <image:caption>مراجعة وتدقيق ملف الاقرار الضريبي لتفادي الغرامات</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/Po0JvBSDdYcdVTW4CK5x</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FPo0JvBSDdYcdVTW4CK5x%2Fcover.webp?alt=media&amp;v=1790687466534</image:loc>
+      <image:title>اصدار سجل تجاري وملحقاتة للجمعيات</image:title>
+      <image:caption>اصدار سجل تجاري وملحقاتة للجمعيات وإضافة الأنشطة المتعلقة في السجل واستخراج التصاريح اللازمة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/QH76GXsPLLlM0iyPaOhx</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FQH76GXsPLLlM0iyPaOhx%2Fcover.webp?alt=media&amp;v=1790687469423</image:loc>
+      <image:title>تدقيق القوائم المالية قبل الاعتماد النهائي </image:title>
+      <image:caption>خدمة مهنية تهدف إلى مراجعة وتدقيق القوائم المالية بدقة عالية قبل اعتمادها رسميًا لضمان سلامتها وخلوها من الأخطاء والتأكد من توافقها مع المعايير المحاسبية والأنظمة المعتمدة مما يعزز الموثوقية المالية و</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/REPN8HdtipmtiRkdgSjU</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FREPN8HdtipmtiRkdgSjU%2Fcover.webp?alt=media&amp;v=1790687472838</image:loc>
+      <image:title>الدعم الاداري </image:title>
+      <image:caption>الدعم الاداري والتنظيمي والمساعدة الادارية وتنسيق الخطابات</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/UHlOYuayNG7UJPmdOk33</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FUHlOYuayNG7UJPmdOk33%2Fcover.webp?alt=media&amp;v=1790687478083</image:loc>
+      <image:title>إعداد الخطة التشغيلية و التنفيذية و الإشراف على تنفيذها</image:title>
+      <image:caption>بناء الخطة التشغيلية والخطة التنفيذية للجهة مع مراعاة الفرق بينهما بناء على أهداف الكيان ووفق معطيات العمل . مراعياً بطاقة الأداء المتوازن الذي يحلل البيئة ويطبق الأنشطة ويستشرف المستقبل ليحقق الأهداف</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/UgsBkVY1iDHUVVRhwcdV</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FUgsBkVY1iDHUVVRhwcdV%2Fcover.webp?alt=media&amp;v=1790687481339</image:loc>
+      <image:title>تصميم منشورات سوشل ميديا</image:title>
+      <image:caption>نقوم بتصميم منشورات احترافية جداً وقابلة للتعديل بما يتوافق مع طلب العميل</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/V2w93WAq50Uc220EUQ8N</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FV2w93WAq50Uc220EUQ8N%2Fcover.webp?alt=media&amp;v=1790687478817</image:loc>
+      <image:title>إدارة الانتخابات ( تبدأ من 5000 تزيد حسب متطلبات العمل )</image:title>
+      <image:caption>تنظيم العملية الانتخابية بالكامل لمجالس الادارات</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/VZDm49aeKpT3YF8cXcS1</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FVZDm49aeKpT3YF8cXcS1%2Fcover.webp?alt=media&amp;v=1790687481525</image:loc>
+      <image:title>إعداد وتطوير الخطط التشغيلية والاستراتيجية المعتمدة للمنظمات غير الربحية</image:title>
+      <image:caption>خدمة استشارية متخصصة في صياغة وهندسة الخطط التشغيلية والاستراتيجية الموجهة للجمعيات والمؤسسات الأهلية، والمصممة خصيصاً للتوافق مع أهداف ومعايير المركز الوطني لتنمية القطاع غير الربحي ورؤية المملكة 203</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/W3if1V1kJFnsM8lyf7Bq</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FW3if1V1kJFnsM8lyf7Bq%2Fcover.webp?alt=media&amp;v=1790687481789</image:loc>
+      <image:title>خدمة إلكترونية واحدة</image:title>
+      <image:caption>تهدف الخدمة إلى توفير تجربة سلسة، معالجة فورية للطلبات، وتواصل واضح مع العميل حتى اكتمال التنفيذ.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/YBOfigOhuUaYOwKr5Zpg</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FYBOfigOhuUaYOwKr5Zpg%2Fcover.webp?alt=media&amp;v=1790687483265</image:loc>
+      <image:title>تصميم موقع الكتروني للجمعيات</image:title>
+      <image:caption>اساعد الجمعيات في تصمم موقع الكتروني يلبي احتياجاتهم بحسب طبيعة عمل الجمعية حيث سيتم : انشاء موقع الكتروني بدومين رسمي سعودي org.sa - لوحة تحكم خاصة بالجمعية من خلالها تستطيع (إدارة الموقع - إضافة مست</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/YHcevqQSTDYRx6P5tE1A</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FYHcevqQSTDYRx6P5tE1A%2Fcover.webp?alt=media&amp;v=1790687483280</image:loc>
+      <image:title>استشارة مجانية لتحليل وتطوير حملاتك الإعلانية</image:title>
+      <image:caption>استشارة مهنية لتحليل حملاتك الحالية أو التخطيط لحملتك القادمة. نساعدك في تحديد القنوات الأنسب لنشاطك (Google, Meta, Snap) وكيفية الوصول لجمهورك بأقل تكلفة ممكنة وأعلى عائد.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/YMxcWGnB0RP9lECDasDO</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FYMxcWGnB0RP9lECDasDO%2Fcover.webp?alt=media&amp;v=1790687483703</image:loc>
+      <image:title>باقة التسويق الرقمي الشاملة (هندسة البريد الإلكتروني وإدارة حملات Google Ads)</image:title>
+      <image:caption>أقدم لك باقة شاملة تجمع بين جلب عملاء جدد عبر محركات البحث، والتواصل المستدام والمباشر مع شركائك وعملائك. تشمل الخدمة إطلاق حملات Google Ads ومتابعة أدائها تحليلياً، إلى جانب هندسة وتنفيذ حملات البريد</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/a0VDu0auyKlrtnIaS1a4</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fa0VDu0auyKlrtnIaS1a4%2Fcover.webp?alt=media&amp;v=1790687432067</image:loc>
+      <image:title>جميع مايتعلق بالسجلات التجارية للجمعيات والمؤسسات والشركات </image:title>
+      <image:caption>نقدم خدمات متكاملة لإنجاز جميع الإجراءات المتعلقة بالسجلات التجارية باحترافية وسرعة. إصدار السجل التجاري للجمعيات والمؤسسات والشركات، وتحديث بيانات مالك السجل والتأكيد السنوي. تنفيذ خدمات الغرفة التجا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/b4LzfvfhmvOwiGYOaiEo</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fb4LzfvfhmvOwiGYOaiEo%2Fcover.webp?alt=media&amp;v=1790687431306</image:loc>
+      <image:title>اغلاق منح صندوق دعم الجمعيات لعام ٢٠٢٣ - ٢٠٢٤ - ٢٠٢٥</image:title>
+      <image:caption>🔥 لا تخاطر بإغلاق منحك! دعها علينا… تجهيز وإغلاق منح صندوق دعم الجمعيات لعام 2023 - 2024 - 2025 باحتراف 👌 📁 إداري | 📊 مالي | 🛠️ فني جاهزية كاملة… ونتائج تُعتمد بثقة ✅</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/bVVV5pXi3gixnF3eUnsQ</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FbVVV5pXi3gixnF3eUnsQ%2Fcover.webp?alt=media&amp;v=1790687434455</image:loc>
+      <image:title>منح شهادات المطالبقة النظم ادارة الجودة (شهادات ISO)</image:title>
+      <image:caption>نقدم خدمات التدقيق الخارجي والمنح الرسمي لشهادات الأيزو (ISO) بنخبة من المراجعين المعتمدين، لتقييم منشأتك ومنحها الشهادة الدولية التي تثبت امتثالها لأعلى المعايير المحلية والعالمية، وبأعلى موثوقية وأن</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/bk5RMUuAARnxkd5VanAA</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fbk5RMUuAARnxkd5VanAA%2Fcover.webp?alt=media&amp;v=1790687435298</image:loc>
+      <image:title>تشخيص وتحليل جودة المبادرات والبرامج وقياس أثرها</image:title>
+      <image:caption>خدمة استشارية متخصصة للجهات غير الربحية، تهدف إلى تشخيص واقع المبادرات والبرامج وتحليل جودة أدائها ونتائجها وشواهدها، وتحديد فرص التحسين، وقياس الأثر والاستدامة وفق منهجية مهنية واضحة. يشمل العمل مراج</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/c0jWhkseqHxte2D6i6eY</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fc0jWhkseqHxte2D6i6eY%2Fcover.webp?alt=media&amp;v=1790687434130</image:loc>
+      <image:title>منحة الاستثمار الاجتماعي (10٪)فقط</image:title>
+      <image:caption>نقوم بعمل جميع الدراسات التي تحتاجها الجمعية للحصول على منحة الاستثمار الاجتماعي...والتجهيز و الرفع</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/c4xwxYgUdFmvq6VFAvUl</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fc4xwxYgUdFmvq6VFAvUl%2Fcover.webp?alt=media&amp;v=1790687436036</image:loc>
+      <image:title>خدمات محاسبية</image:title>
+      <image:caption>خدمات محاسبية للمنشآت والشركات نقدم لك خدمات محاسبية تساعدك على تنظيم حساباتك ومتابعة أداء منشأتك: ✅ مسك وإدارة الحسابات والدفاتر ✅ تسجيل وتبويب العمليات المالية ✅ إعداد القوائم والتقارير المالية ✅ ال</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/cEk61HlbeilvSy63EPqZ</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FcEk61HlbeilvSy63EPqZ%2Fcover.webp?alt=media&amp;v=1790687436570</image:loc>
+      <image:title>العنوان الوطني</image:title>
+      <image:caption>اختيار أو تحديث العنوان الوطني</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/cHPrNRc02XMfgJYdq5bD</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FcHPrNRc02XMfgJYdq5bD%2Fcover.webp?alt=media&amp;v=1790687435939</image:loc>
+      <image:title>    إصدار تصاريح الاستثمار ومتابعة الإجراءات حتى الاعتماد.</image:title>
+      <image:caption>خدمة متخصصة في إصدار تصاريح الاستثمار للجهات غير الربحية عبر منصة نوى، تشمل تجهيز الطلب، واستكمال جميع المتطلبات، ورفع المستندات، ومتابعة الطلب مع الجهات المختصة حتى إصدار التصريح، مع ضمان سرعة الإنجا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/cYxoic7MPfPsOSADqPjc</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FcYxoic7MPfPsOSADqPjc%2Fcover.webp?alt=media&amp;v=1790687444882</image:loc>
+      <image:title>خدمات الاستشارات الإدارية والحوكمة وتطوير الأداء المؤسسي</image:title>
+      <image:caption>أقدّم خدمات استشارية متخصصة تهدف إلى رفع كفاءة المنظمات وتحسين جاهزيتها المؤسسية عبر حزمة حلول احترافية تشمل: تطوير الأنظمة الإدارية، بناء أطر الحوكمة والامتثال، تصميم وتنفيذ البرامج التدريبية التطبيق</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/chPrsjnwfUgqJuaB8dYs</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FchPrsjnwfUgqJuaB8dYs%2Fcover.webp?alt=media&amp;v=1790687438664</image:loc>
+      <image:title>فتح حساب بنكي واحد للجمعيات الأهلية</image:title>
+      <image:caption>نتولى تجهيز ومراجعة مستندات الجمعية والتنسيق مع البنك والمركز الوطني حتى فتح وتنشيط حساب بنكي واحد واستلام رقم الـIBAN.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/ct3PXfChc9dLSKqO7jgI</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fct3PXfChc9dLSKqO7jgI%2Fcover.webp?alt=media&amp;v=1790687439189</image:loc>
+      <image:title>نقل ملكية المركبة بين افراد العائلة </image:title>
+      <image:caption>نقل المركبة بين أفراد العائلة ( ابن ـ ابنه ـ أخ شقيق ـ أخت شقيقه ـ أب ـ أم ) يتطلب أن يكون لدى الطرف الأخر القدرة على تأمين المركبة لنقل الملكية و قيمة التأمين تختلف حسب العمر و مرات الحوادث المسجلة ع</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/dlfwadIcTKTjxAzkIP3N</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FdlfwadIcTKTjxAzkIP3N%2Fcover.webp?alt=media&amp;v=1790687442537</image:loc>
+      <image:title>اشتراك الغرفة التجارية للجمعيات </image:title>
+      <image:caption>خدمة اشتراك الغرفة التجارية للجمعيات نقدم خدمة إصدار وتجديد اشتراك الغرفة التجارية للجمعيات برقم ترخيص الجمعية بكل سهولة واحترافية، مع متابعة الإجراءات والمتطلبات اللازمة حتى إتمام الخدمة. تشمل الخدمة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/epciKn3eTzm9FLRaPYB0</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FepciKn3eTzm9FLRaPYB0%2Fcover.webp?alt=media&amp;v=1790687445698</image:loc>
+      <image:title>خدمة الاستثمار الاجتماعي وتنمية الموارد المالية</image:title>
+      <image:caption>اسم الخدمة: خدمة الاستثمار الاجتماعي وتنمية الموارد المالية ​القسم / التصنيف: الاستدامة المالية وتطوير القطاع غير الربحي والمسؤولية الاجتماعية (CSR) ​وصف الخدمة: خدمة استشارية نوعية تهدف إلى تمكين الج</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/h7yJxwLeIenqfAK6xdXR</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fh7yJxwLeIenqfAK6xdXR%2Fcover.webp?alt=media&amp;v=1790687451127</image:loc>
+      <image:title>تشخيص احتياج الجمعية غير الربحية وتحديد أولوية التطوير ومسار التدخل</image:title>
+      <image:caption>إذا كانت لدى الجمعية غير الربحية عدة احتياجات إدارية أو تنظيمية، أو لم يتضح لها من أين تبدأ في التطوير، تساعد هذه الخدمة على تكوين صورة مهنية مختصرة عن واقعها الحالي وتحديد الاحتياج الأكثر أولوية. تشم</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/hnLlKnDXwMHy3MbhQwc3</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FhnLlKnDXwMHy3MbhQwc3%2Fcover.webp?alt=media&amp;v=1790687450460</image:loc>
+      <image:title>استشارات متقدمة وشاملة تمكّن المنشآت والشركات والجمعيات</image:title>
+      <image:caption>حلول استشارية متقدمة وشاملة تمكّن المنشآت والشركات والجمعيات من قيادة أعمالها بكفاءة وحماية مصالحها. نجمع بين الخبرة الإدارية الاستراتيجية، تخطيط وتنفيذ المشاريع، وتوسيع وتطوير الأعمال، إلى جانب تقديم</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/jyOMeKllWFw6deUyqu6Y</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FjyOMeKllWFw6deUyqu6Y%2Fcover.webp?alt=media&amp;v=1790687453412</image:loc>
+      <image:title>اعداد الخطة الاستراتيجية و التشغيلية و التنفيذية للجمعيات</image:title>
+      <image:caption>اعداد خطة استراتيجة لمدة 4 سنوات بناء على اهداف الجمعية الموجودة في اللائحة الاساسية مع ترجمة هذه الخطة لبرامج ومشاريع تشغيلية سنوية تنفيذية واقعية</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/kGvdBsHRQgLYbTT3Q5Zf</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FkGvdBsHRQgLYbTT3Q5Zf%2Fcover.webp?alt=media&amp;v=1790687453750</image:loc>
+      <image:title>خدمة إطلاق وإدارة حملات Google Ads (نتائج مستهدفة وتحليل دقيق)</image:title>
+      <image:caption>أقدم لك خدمة متكاملة لإطلاق وإدارة الحملات الإعلانية على Google Ads، بدءاً من اختيار الكلمات المفتاحية الاستراتيجية واستهداف الجمهور المناسب، وصولاً إلى المتابعة والتحليل المستمر للأداء عبر Google Ana</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/m9Vdcu2vrOWKzzJZVyFb</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fm9Vdcu2vrOWKzzJZVyFb%2Fcover.webp?alt=media&amp;v=1790687455915</image:loc>
+      <image:title>رفع المشاريع على منصة إحسان</image:title>
+      <image:caption>رفع المشاريع على منصة إحسان ورفع تقارير الأثر بعد اكتمال تنفيذ المشروع</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/mTviGY3rDrTbHcR2Yuct</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FmTviGY3rDrTbHcR2Yuct%2Fcover.webp?alt=media&amp;v=1790687461402</image:loc>
+      <image:title>إدارة المشروعات (يتم التواصل قبل تقديم عرض السعر)</image:title>
+      <image:caption>(خدمة تحتاج تواصل مع البائع قبل الدفع) نعمل علي ادارة المشروعات بكل احترافية وإتقان. ادارة المشروعات نقوم بإدارة مرحلة تنفيذ المشروع نيابة عن الجمعية . وتبدأ بعد الترسية ...وتنتهي باستلام الجهة للمشرو</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/mW5yBwnrWiBQZPBACrU7</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FmW5yBwnrWiBQZPBACrU7%2Fcover.webp?alt=media&amp;v=1790687458906</image:loc>
+      <image:title>الاستشارات الادارية و الجوده ومعالجه المشاكل الاداريه وتقييم مستوى منظمتك حاليا </image:title>
+      <image:caption>خدمات استشارية على مستوى متقدم جدا للجمعيات والشركات والجهات الحكوميه</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/nplkdOSCvDqcaI1fVWR8</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FnplkdOSCvDqcaI1fVWR8%2Fcover.webp?alt=media&amp;v=1790687461001</image:loc>
+      <image:title>تصميم سيرة ذاتية احترافية متوافقة مع أنظمة التوظيف والتقديم على الوظائف المناسبة</image:title>
+      <image:caption>تصميم السيرة الذاتية، التقديم على الوظائف،</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/o5exihkfopmcaWheW0jv</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fo5exihkfopmcaWheW0jv%2Fcover.webp?alt=media&amp;v=1790687463279</image:loc>
+      <image:title>تقييم جودة أداء المبادرات والبرامج – التنفيذ والنتائج والأثر والاستدامة</image:title>
+      <image:caption>خدمة استشارية متخصصة لتقييم جودة أداء المبادرات والبرامج من خلال قراءة متكاملة لأربعة أبعاد رئيسية: • التنفيذ: مراجعة مستوى التنفيذ، والوصول إلى المستفيدين، ومدى إنجاز ما خُطط له. • النتائج: تحليل ما </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/oHzNLGShzAJDLMYyhKas</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FoHzNLGShzAJDLMYyhKas%2Fcover.webp?alt=media&amp;v=1790687465397</image:loc>
+      <image:title>تفعيل خدمة مقيم للجمعيات </image:title>
+      <image:caption>يسرنا الإعلان عن تفعيل &quot;خدمة مقيم للجمعيات&quot; بشكل رسمي! من الآن فصاعداً، أصبحت إدارة المعاملات، تجديد الإقامات، وتأشيرات الخروج والعودة تتم بضغطة زر واحدة وبكفاءة رقمية عالية، مما يتيح لنا تركيز جهودنا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/oabqonkZIbj6ntSrHyQr</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FoabqonkZIbj6ntSrHyQr%2Fcover.webp?alt=media&amp;v=1790687461782</image:loc>
+      <image:title>تصميم واجهات تطبيقات احترافية UI/UX باستخدام Figma</image:title>
+      <image:caption>خدمة تصميم واجهات وتجربة المستخدم (UI/UX) للتطبيقات والمواقع باستخدام Figma باحترافية عالية. تشمل الخدمة: ✅ تحليل فكرة المشروع ومتطلباته ✅ تصميم واجهات عصرية وسهلة الاستخدام ✅ تصميم User Flow وتجربة ا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/p1CHu7QHL3XBIRUiNT4t</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fp1CHu7QHL3XBIRUiNT4t%2Fcover.webp?alt=media&amp;v=1790687463681</image:loc>
+      <image:title>تصميم موقع الكتروني احترافي </image:title>
+      <image:caption>برمجة وتطوير تطوير مواقع إنشاء موقع إلكتروني انشاء وتصميم مواقع بأقل سعر وأعلى جودة هل تبحث عن موقع احترافي يعكس هوية مشروعك بأفضل جودة وسعر مناسب؟ أنت في المكان الصحيح انا علي مبرمج مواقع اشتغلت ع مش</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/pkQSpBONJFGh6G4twwbc</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FpkQSpBONJFGh6G4twwbc%2Fcover.webp?alt=media&amp;v=1790687467492</image:loc>
+      <image:title>وضع الخطط التشغيلية ومتابعة تنفيذها</image:title>
+      <image:caption>نقدم خدمة إعداد الخطط التشغيلية ومتابعة تنفيذها عبر تحويل الأهداف الاستراتيجية إلى مبادرات عملية واضحة، مع تحديد مؤشرات أداء دقيقة، وجداول زمنية، ومسؤوليات محددة. كما نوفر نظام متابعة احترافي (تقارير </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/ptfrFGSq28ASSl2gGtMl</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FptfrFGSq28ASSl2gGtMl%2Fcover.webp?alt=media&amp;v=1790687467630</image:loc>
+      <image:title>تقديم استشارة</image:title>
+      <image:caption>تقديم استشارة مجانية للجهة لمراجعة طبيعة اعمالها ومايلزم لبناء خطة عمل محكمة</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/qKxDqVg7EYQrERhNCVVi</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FqKxDqVg7EYQrERhNCVVi%2Fcover.webp?alt=media&amp;v=1790687471158</image:loc>
+      <image:title>تصميم بروشور احترافي (3 طيات) بوجهين مع عرض موك آب 3D</image:title>
+      <image:caption>هل تبحث عن طريقة احترافية لعرض خدماتك أو منتجاتك؟ أقدم لك خدمة تصميم بروشور إبداعي يجمع بين الجمالية والوضوح. ما الذي سأقدمه لك في هذه الخدمة؟ • تصميم وجهين: استغلال كامل للمساحات لتوزيع المحتوى بشكل </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/qWXRLiuGDdwFmjqeAKTx</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FqWXRLiuGDdwFmjqeAKTx%2Fcover.webp?alt=media&amp;v=1790687473936</image:loc>
+      <image:title>الإستشارات في مجال الإسناد الحكومي وإدارة المشاريع ( مجانا&quot;) </image:title>
+      <image:caption>الاستشارات الإدارية والفنية نقدم جميع الاستشارات الإدارية والفنية المتعلقة بالإسناد الحكومي بدايه من تسجيل الجمعية في منصة اعتماد ونهاية باغلاق المشروع</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/qWjegl2R4qJA8lRmHPyW</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FqWjegl2R4qJA8lRmHPyW%2Fcover.webp?alt=media&amp;v=1790687473933</image:loc>
+      <image:title>الشرح والمراجعة للعرض المالي والفني </image:title>
+      <image:caption>ماذا يشمل العرض المالي؟ • تكلفة الخدمة موضّحة بشكل واضح وشفاف • تفصيل البنود (ما الذي ستحصلان عليه مقابل السعر) • خيارات مرنة للدفع (إن وُجدت) • قيمة مقابل السعر وليس مجرد رقم ماذا يشمل العرض الفني؟ •</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/qrbUkCh2UlBA4sghnDxA</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FqrbUkCh2UlBA4sghnDxA%2Fcover.webp?alt=media&amp;v=1790687470011</image:loc>
+      <image:title>خدمات التأسيس، الهيكلة الإدارية والخدمات (للشركات، والجمعيات)استخراج السجلات</image:title>
+      <image:caption>خدمة شاملة ومتكاملة لإطلاق وتطوير الكيانات القانونية والإدارية. نتولى كافة إجراءات التأسيس النظامي، إصدار السجلات والتراخيص، صياغة وتوثيق عقود التأسيس، بالإضافة إلى بناء الهياكل التنظيمية وتفعيل التخص</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/r6TG4ggb9frVaoHZIzsF</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fr6TG4ggb9frVaoHZIzsF%2Fcover.webp?alt=media&amp;v=1790687471075</image:loc>
+      <image:title>تقديم خدمة الحوكمة</image:title>
+      <image:caption>اقوم بتجهيز ملف الحوكمة كامل و مراجعته</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/rTkfQBfz6rt0gTDMO81L</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FrTkfQBfz6rt0gTDMO81L%2Fcover.webp?alt=media&amp;v=1790687474906</image:loc>
+      <image:title>منتج عون ( صندوق دعم الجمعيات )</image:title>
+      <image:caption>🚀 *عرض خاص لفترة الإطلاق* هل تسعى جمعيتك للاستعداد الاحترافي والتقديم على منح صندوق دعم الجمعيات لعام 2026 م ؟ *الآن لديك فرصة مميزة* 🔥 🎁 *عرض خاص وحصري عند الانضمام إلى منتج „عون*“ 💼 *نعمل معك خط</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/rkr1hCbYtjQtKQRNbptC</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Frkr1hCbYtjQtKQRNbptC%2Fcover.webp?alt=media&amp;v=1790687476289</image:loc>
+      <image:title>إعداد وتجهيز العرض المالي والفني (شراء مباشر)</image:title>
+      <image:caption>خدمة إعداد وتجهيز العرض المالي والفني نساعدك على تقديم مشروعك أو خدمتك بشكل احترافي ومقنع من خلال إعداد عرض فني يوضّح آلية التنفيذ ونقاط القوة، وعرض مالي منظّم يبيّن التكاليف والتسعير بوضوح. 1.عرض واض</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/soK9KRRnGvamJUOoJIqK</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FsoK9KRRnGvamJUOoJIqK%2Fcover.webp?alt=media&amp;v=1790687476511</image:loc>
+      <image:title>    تصميم هوية بصرية احترافية بجميع مكوناتها</image:title>
+      <image:caption>أقدم خدمة تصميم هوية بصرية متكاملة للجمعيات والمؤسسات غير الربحية بما يتوافق مع اشتراطات المركز الوطني لتنمية القطاع غير الربحي، لتعزيز الهوية المؤسسية وإبراز رسالتها بصورة احترافية وموحدة في جميع الق</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/tWltl9k2NsYWyk86PBua</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FtWltl9k2NsYWyk86PBua%2Fcover.webp?alt=media&amp;v=1790687476953</image:loc>
+      <image:title>إجراءات الحوكمة </image:title>
+      <image:caption>إجراءات الحوكمة من ملفات ونحوه</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/txr3j2hPJpOuRfKu8R6r</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Ftxr3j2hPJpOuRfKu8R6r%2Fcover.webp?alt=media&amp;v=1790687477034</image:loc>
+      <image:title>ساقوم بتجهيز الخطابات وتنسيقها وتكون جاهزة للارسال والطباعة مجاناً</image:title>
+      <image:caption>كتابة الخطابات وتنسيقها بالغتين العربية والانجليزية مجانا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/uBRwWVSF1mWat0dAiMhZ</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FuBRwWVSF1mWat0dAiMhZ%2Fcover.webp?alt=media&amp;v=1790687477705</image:loc>
+      <image:title>تجهيز خطة تشغيلية و استراتيجية للجهات</image:title>
+      <image:caption>اقوم بتجهيز خطة تشغيلية و خطة استراتيجية و شرح آلية التطبيق</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/uuI8EiDOB6v1wgMjGnbk</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FuuI8EiDOB6v1wgMjGnbk%2Fcover.webp?alt=media&amp;v=1790687478539</image:loc>
+      <image:title>إدارة الحملات الإعلانية الرقمية (Digital Advertising)</image:title>
+      <image:caption>نقدم خدمات متكاملة في إدارة الإعلانات الرقمية لزيادة الظهور، وجذب العملاء المحتملين، وتحقيق نمو فعلي في أعمالك. نعتمد على استراتيجيات مدروسة، واستهداف دقيق، وتحسين مستمر للحملات لضمان تحقيق أفضل النتا</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/w11nvRcd8uB7ltOP2qja</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fw11nvRcd8uB7ltOP2qja%2Fcover.webp?alt=media&amp;v=1790687481483</image:loc>
+      <image:title>الإسناد الحكومي/ الباقة الشهرية الشاملة (الجمعيات الناشئة)</image:title>
+      <image:caption>باقة اشتراك شهري تشمل جميع الخدمات الي مرحلة الترسية الخدمات الالكترونية تسجيل المنشأة في منصة اعتماد بناء ملف الإسناد الحكومي البحث عن المشاريع المناسبة إعداد العرض الفني والعرض المالي للمشروع رفع ال</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/wDQxFfZvOszhGmj2ZBLL</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FwDQxFfZvOszhGmj2ZBLL%2Fcover.webp?alt=media&amp;v=1790687481358</image:loc>
+      <image:title>نقوم بادارة قسم الموارد البشرية لديك</image:title>
+      <image:caption>نوفر خدمة إدارة الموارد البشرية للمنشآت عن بُعد، بحيث نقوم بتنفيذ المهام اليومية للموارد البشرية دون الحاجة إلى توظيف موظف بدوام كامل. تشمل الخدمة: * إعداد عقود العمل. * إدارة ملفات الموظفين. * إدارة </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/wZlvJwHfAuEH6tmQOYV2</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2FwZlvJwHfAuEH6tmQOYV2%2Fcover.webp?alt=media&amp;v=1790687483872</image:loc>
+      <image:title>اعداد ملفات مشاريع احترافية جداً </image:title>
+      <image:caption>نقوم بإعداد وابتكار مشاريع احترافية ترضي العميل دراسة الاحتياج الخطة التنفيذية الموازنة التقديرية مؤشرات الأداء الشركاء والداعمون تصميم ملف احترافي</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/service/x7W7sEUvJavj7t3bHD5l</loc>
+    <lastmod>2026-09-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/services%2Fx7W7sEUvJavj7t3bHD5l%2Fcover.webp?alt=media&amp;v=1790687483809</image:loc>
+      <image:title>فتح محفظة استثمارية للجمعيات الخيرية</image:title>
+      <image:caption>فرصة لا تقدر بثمن!!! ان الاستدامة المالية هي أكثر ما يركز عليه المانحين وصندوق دعم الجمعيات لذا نقدم لكم هذه الخدمة المميزة وفقًا للآتي : - نعمل معكم على فتح المحفظة الاستثمارية (يفضل يكون لدى الجمعية</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/category/Other</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Ibrahim_High_Tech</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2F09NN0iqFMNUSNNQWYpuLMgIz5M52%2Favatar.webp?alt=media&amp;token=9dba2391-098e-4811-ad1a-db88e29fce55</image:loc>
+      <image:title>شركة التقنية العالية للتسويق الالكتروني (هاي تك) - التسويق الالكتروني</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/mohamed_shams88</loc>
+    <lastmod>2026-07-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Sa_21</loc>
+    <lastmod>2026-04-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/ali10</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2F0liQX4ILTGWWrbS18gA2odwrj9c2%2Favatar.webp?alt=media&amp;token=c6d8b298-c797-442c-b85e-3a6937e200c1</image:loc>
+      <image:title>Ali Mohamed Ali - مطور ويب</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Faisal434343</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2F14YycuHZdmaC5WLMGnlzre3IQ4g2%2Favatar.webp?alt=media&amp;token=3832e5a0-5c30-491d-a0a9-625ccafe0dac</image:loc>
+      <image:title>فيصل الرشيدي - مقدم خدمات الكترونية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/waad_22</loc>
+    <lastmod>2026-08-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abubaker2030</loc>
+    <lastmod>2026-07-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/gehabakr</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2F32jjo6WsZ8flbga3DI8MpijzLcs1%2Favatar.webp?alt=media&amp;token=ed5ad63b-1260-4f5a-93d6-a23cd25823e7</image:loc>
+      <image:title>وجيه محمد محمد بكر - خبير ومستشار مالي واداري</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/abayashot</loc>
+    <lastmod>2026-08-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/YASIR_ALOTAIBI</loc>
+    <lastmod>2026-06-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Saeed</loc>
+    <lastmod>2026-03-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Omar</loc>
+    <lastmod>2026-03-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/uthman1107</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2F88K2MnLj3eSuHqdIjMBv20MyQLy1%2Favatar.webp?alt=media&amp;token=9b18e253-de2e-4d35-8630-9722551639ae</image:loc>
+      <image:title>عثمان علي محمد الشهراني  - مدير الشراكات </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/SultanAbdullah</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/algannas55</loc>
+    <lastmod>2026-03-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/admin_help</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FC1M6wYQu5xN5a2SYskF5A4NwJlc2%2Favatar.webp?alt=media&amp;token=a15af378-7045-4c18-9e7f-455ec5881e66</image:loc>
+      <image:title>منصة إنالة  - Admin</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/rakan_alotaibi</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/aamaa</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FDYnvmnIw2vdRoBTvq7xIo1uzr9x1%2Favatar.webp?alt=media&amp;token=006e697f-dc1e-439d-81d3-3d67505ee3e6</image:loc>
+      <image:title>أحمد علي العمودي - مستشار</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/TUV_125</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FEnx4Jr21nkVlYAxIhPuGX1OhaHs1%2Favatar.webp?alt=media&amp;token=88be3376-e4f1-49f9-ad96-484504e28e69</image:loc>
+      <image:title>TUV UNITED ARABIA - مدير العلاقات العامة </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Reem</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/ibrahim3299</loc>
+    <lastmod>2026-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Hassan60</loc>
+    <lastmod>2026-01-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Shouqnsll11</loc>
+    <lastmod>2026-08-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/WalidWaheed86</loc>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/AHMED_ALHUSSEINI</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FHQeMYXVifJbPzUhn9kYWTvp10oz2%2Favatar.webp?alt=media&amp;token=e432889f-31fc-49b2-a39f-d76833b6791e</image:loc>
+      <image:title>أحمد الحسيني - محاسب_أخصائي ضرائب</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/EnaLink</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FJkpr1FRFhReMCHN6jfdcEXJQj2L2%2Favatar.webp?alt=media&amp;token=d98b0c94-ab70-48fc-a4c0-6896a932c9a3</image:loc>
+      <image:title>شركة إنالة الإدارية  - 123456</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Naawaf779</loc>
+    <lastmod>2026-08-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Nawaf_099</loc>
+    <lastmod>2026-05-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Mohamed_mostafa22</loc>
+    <lastmod>2026-07-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/abodanh30_</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FL23Bg2QGb6RLOrP3P96VIAJZaw93%2Favatar.webp?alt=media&amp;token=bd8a8938-c26e-4016-a2ab-56010da9e301</image:loc>
+      <image:title>طلال محمد علي الشمري - مدير مالي </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Smart_Script</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Mosh1422</loc>
+    <lastmod>2026-05-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/SA18</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/amusa</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/none_11448</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Salem_k1419</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FMmYiGnSnGkZw5fND8SSPmshbswt2%2Favatar.webp?alt=media&amp;token=f91447a5-8fc3-4d4e-b818-fb4dc0f4cfa5</image:loc>
+      <image:title>سالم بن عبد الكريم العجيري - مستشار إداري</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/OMAR2007</loc>
+    <lastmod>2026-03-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Mahmoud1985</loc>
+    <lastmod>2026-07-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/ghaida1423</loc>
+    <lastmod>2026-07-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Maqbul</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FOaxdCetVFTggj5tQ2kIAcqjpAfh2%2Favatar.webp?alt=media&amp;token=c07ebaa4-ecbd-42f0-b707-13cca1df8dec</image:loc>
+      <image:title>مقبول غرم الله العلياني  - مستشار استراتيجي في القطاع غير الربحي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/omr</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Omar_bahassan</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FPDUJAhqJssa9XiwXDr9y3BNpNMf2%2Favatar.webp?alt=media&amp;token=40220574-c523-4359-8806-74d499e3b917</image:loc>
+      <image:title>Omar Mohammed Bahassan - Omar@123</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/AMF123456</loc>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/mohalkhrasi</loc>
+    <lastmod>2026-04-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Salman7045</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FPqa3g2d0GAfBhSJqzDmg5XmdL9i1%2Favatar.webp?alt=media&amp;token=43e7a590-9729-4e7a-a560-162437e08128</image:loc>
+      <image:title>سلمان علي العبدلي - ممارس قانوني / مستشار أسري / مدرب / علاقات عامة وتحليل وتخطيط / كوتش لايف وتطوير </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/sami_2030</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FQsexafplMgUsxcmoZEWknZG4U2b2%2Favatar.webp?alt=media&amp;token=0b43ef20-dfc5-4344-8446-ac18304f9124</image:loc>
+      <image:title>سامي فراج اليوبي - SAmi112211</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/A_1974</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FSsaIrp1p71bbkqpQhkJl0Sntvzt1%2Favatar.webp?alt=media&amp;token=53d578eb-15bf-4008-9fb5-53c905bc6005</image:loc>
+      <image:title>عبدالهادي العتيبي - ادارة اعمال </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/mazid1408</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FT1ZnvCE4ynRGdxNHNgYrJuma5H12%2Favatar.webp?alt=media&amp;token=0713955d-1adc-4ea8-b1f0-d5b45694a5c1</image:loc>
+      <image:title>مزيد هلال الوسيدي - تنمية موارد القطاع الخيري</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Renad_1</loc>
+    <lastmod>2026-09-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Almlhm_</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FVqzBiuRHhUNWDDkOL8KhQqYGw2Y2%2Favatar.webp?alt=media&amp;token=2ee4ee0e-f1ec-471b-adec-82ce1e895d5f</image:loc>
+      <image:title>عبد العزيز خالد الملحم - رئيس تنفيذي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/iiryc</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Nehalmohamed</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Hanan86_</loc>
+    <lastmod>2026-09-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Njoudaq90</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/hazem44</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Shmoua_aldhesse</loc>
+    <lastmod>2026-08-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/SULtan_123</loc>
+    <lastmod>2026-03-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/aamnjiapn1993</loc>
+    <lastmod>2026-05-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abdulla91</loc>
+    <lastmod>2026-08-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/lootf</loc>
+    <lastmod>2026-03-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abeerali_14002</loc>
+    <lastmod>2026-08-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/hamdan_139</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FaIfzZUBXBmSQAPtWcyxOxuUCrwq2%2Favatar.webp?alt=media&amp;token=5a12b333-c56d-4745-bf64-10a6aa49ab7d</image:loc>
+      <image:title>حمدان زين محمد العرياني - متخصص في القطاع غير الربحي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Eidan_545</loc>
+    <lastmod>2026-03-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/snabl</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FauAPv926yQd0p3c42P34xYbouKg1%2Favatar.webp?alt=media&amp;token=285dd3ac-5e61-43d4-b308-28da4880be46</image:loc>
+      <image:title>سنابل - صحفي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Nashat2005</loc>
+    <lastmod>2026-08-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/majed_knr</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FbfekF3RSYLh6LRgzuUrORtG4aAV2%2Favatar.webp?alt=media&amp;token=cd434240-a141-4cd1-beab-25b2a013a568</image:loc>
+      <image:title>ماجد العويقيل - القطاع غير الربحي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/abdulhadi7</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FcEi4PXYVBfQZoKfiu69aFVyZgvF2%2Favatar.webp?alt=media&amp;token=9389365a-7629-4d79-bdf9-689a006ca8b0</image:loc>
+      <image:title>عبدالهادي عياد العتيبي - مستشار البناء المؤسسي</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Alotibi_2030</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/khaleljo55</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/abdullateef_alshuraifi</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/alsfer111</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/aliyhg</loc>
+    <lastmod>2026-04-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/jeem7e</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2Few6uV7rHU8SygoyUo9RVIP6CKtH2%2Favatar.webp?alt=media&amp;token=adf824aa-636e-434c-852d-549d3d09c34d</image:loc>
+      <image:title>judy nasir - IT speciliest</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/alyhomaly_32</loc>
+    <lastmod>2026-06-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/ali5555</loc>
+    <lastmod>2026-03-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/shawesh2005</loc>
+    <lastmod>2026-06-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Khidmati_516</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FjDDYWBbx2yfQ1kPPoiRH68vsk3K3%2Favatar.webp?alt=media&amp;token=e4f1b880-a569-44a9-a062-51aeaa30fb6c</image:loc>
+      <image:title>عبدالعزيز حسن العبدلي - خدمات إلكترونيه</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abdulfattah_Ali</loc>
+    <lastmod>2026-05-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Haal</loc>
+    <lastmod>2026-07-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Alis</loc>
+    <lastmod>2026-07-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/abu3dnan_sd</loc>
+    <lastmod>2026-05-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/kaaa6000</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FmiJvnLwYYHT8KtYxXH7wKbc2wSj2%2Favatar.webp?alt=media&amp;token=f1e05a09-2801-41e2-859e-37ab77ebc292</image:loc>
+      <image:title>خالد ابراهيم العويقيل - عمل حر</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/saad_2060</loc>
+    <lastmod>2026-07-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abdelrahman_m</loc>
+    <lastmod>2026-03-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Eslam4E3lam</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Khoulod82</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/sallih_143</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/admin</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/SARAH</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2Fsf5hqkyuH8XWbs5K8zch2rdyJmY2%2Favatar.webp?alt=media&amp;token=9904980c-2327-4738-9545-6388991c4e4d</image:loc>
+      <image:title>Sarah Ahmed - مصممة جرافيك </image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Hezam</loc>
+    <lastmod>2026-02-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/AsmaDakhil</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Dalal</loc>
+    <lastmod>2026-07-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Eram</loc>
+    <lastmod>2026-09-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/mohamed</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FvVwMTynpxBe548MeLzV6AF1uaR22%2Favatar.webp?alt=media&amp;token=60d707e1-88e5-4a66-8e2d-f37191819386</image:loc>
+      <image:title>mohamed Fouzzi - bayrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/skills_2030</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2Fw8wdMSNRmyZB8v63a2bwiVqWE7A3%2Favatar.webp?alt=media&amp;token=f1b04121-3c0b-44da-aa8c-336bf1dfe2e4</image:loc>
+      <image:title>شركة مالتيبل سكيلز - إدارة البرامج التدريبية</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abdullah_Alhabib</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FwJsnsj9IlCTnVUipH2QKr4y1dDl1%2Favatar.webp?alt=media&amp;token=9f50cfaf-9017-4f2a-9b95-4bdaf781b9b0</image:loc>
+      <image:title>Abdullah Alhabib - Administrative Specialist</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/mar_23</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Abushab</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/Salman</loc>
+    <lastmod>2026-02-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/ruyak_hr</loc>
+    <lastmod>2026-08-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/RB_CO</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://firebasestorage.googleapis.com/v0/b/marketplace-be0c5.firebasestorage.app/o/profile-images%2FysVEKt7QI0gcSV1uocqz1L7jOQl1%2Favatar.webp?alt=media&amp;token=9119d1ca-0415-42b0-ac83-cc87347b492a</image:loc>
+      <image:title>شركة آر بي سي أو المحدودة - ceo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://enalink.sa/user/mmayyad</loc>
+    <lastmod>2026-03-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

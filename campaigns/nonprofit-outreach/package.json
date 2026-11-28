@@ -1,0 +1,14 @@
+{
+  "name": "enalah-nonprofit-outreach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Professional B2B Email Outreach Campaign targeting Saudi Non-Profits using Resend",
+  "scripts": {
+    "preview": "node preview.js",
+    "validate": "node validate.js",
+    "dry-run": "node send-campaign.js --dry-run",
+    "test-send": "node send-campaign.js --test",
+    "send": "node send-campaign.js --execute --confirm"
+  }
+}

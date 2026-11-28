@@ -1,0 +1,22 @@
+{
+  "name": "enalink-firebase-supabase-migration",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Repeatable Firebase → Supabase data, auth, and storage migration",
+  "scripts": {
+    "export:auth": "node 01-export-auth-users.js",
+    "import:auth": "node 02-import-auth-users.js",
+    "export:firestore": "node 03-export-firestore.js",
+    "import:firestore": "node 04-import-firestore.js",
+    "migrate:storage": "node 05-migrate-storage.js",
+    "validate": "node 06-validate.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
+    "firebase-admin": "^13.0.2",
+    "pg": "^8.13.3",
+    "uuid": "^11.1.0"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/send-email-verification.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/verify-email.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/notify-missing-service.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/send-email.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/send-password-reset.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/send-campaign.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/resend-usage.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/sitemap.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/prerender.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "api/cron-remind-unanswered.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron-remind-unanswered",
+      "schedule": "0 10 * * *"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "methods": ["OPTIONS"],
+      "headers": {
+        "Access-Control-Allow-Credentials": "true",
+        "Access-Control-Allow-Origin": "*",
+        "Access-Control-Allow-Methods": "GET,OPTIONS,PATCH,DELETE,POST,PUT",
+        "Access-Control-Allow-Headers": "X-CSRF-Token, X-Requested-With, Accept, Accept-Version, Content-Length, Content-MD5, Content-Type, Date, X-Api-Version, Authorization, X-Server-Key, X-Cron-Secret"
+      },
+      "status": 200
+    },
+    {
+      "src": "/api/prerender",
+      "dest": "/api/prerender.js"
+    },
+    {
+      "src": "/api/sitemap.xml",
+      "dest": "/api/sitemap.js"
+    },
+    {
+      "src": "/api/sitemap",
+      "dest": "/api/sitemap.js"
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/api/sitemap.js"
+    },
+    {
+      "src": "/api/payout",
+      "dest": "/api/payout.js"
+    },
+    {
+      "src": "/api/send-email-verification",
+      "dest": "/api/send-email-verification.js"
+    },
+    {
+      "src": "/api/verify-email",
+      "dest": "/api/verify-email.js"
+    },
+    {
+      "src": "/api/notify-missing-service",
+      "dest": "/api/notify-missing-service.js"
+    },
+    {
+      "src": "/api/send-email",
+      "dest": "/api/send-email.js"
+    },
+    {
+      "src": "/api/send-password-reset",
+      "dest": "/api/send-password-reset.js"
+    },
+    {
+      "src": "/api/send-campaign",
+      "dest": "/api/send-campaign.js"
+    },
+    {
+      "src": "/api/resend-usage",
+      "dest": "/api/resend-usage.js"
+    },
+    {
+      "src": "/api/cron-remind-unanswered",
+      "dest": "/api/cron-remind-unanswered.js"
+    },
+    {
+      "src": "/api/(.*)",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/server.js"
+    }
+  ]
+}

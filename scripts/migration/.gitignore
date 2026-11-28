@@ -1,0 +1,6 @@
+.env
+serviceAccountKey.json
+*.pem
+data/
+reports/
+node_modules/

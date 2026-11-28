@@ -1,0 +1,122 @@
+// Service-related data constants
+
+export const deliveryTimes = [
+  "يوم واحد",
+  "يومين",
+  "ثلاثة أيام",
+  "أربعة أيام",
+  "خمسة أيام",
+  "ستة أيام",
+  "أسبوع",
+  "أسبوعين",
+  "ثلاثة أسابيع",
+  "شهر",
+  "شهرين",
+  "ثلاثة أشهر",
+  "اربعة أشهر",
+  "خمسة أشهر",
+  "ستة أشهر",
+  "سبعة أشهر",
+  "ثمانية أشهر",
+  "تسعة أشهر",
+  "عشرة أشهر",
+  "أحد عشر شهر",
+  "سنة",
+];
+
+// Generate prices from 5 SAR to 1000 SAR in increments of 5
+export const prices = Array.from({ length: 1000 }, (_, i) => (i + 1) * 5);
+
+export const categories = [
+  {
+    id: "all-services",
+    title: "جميع الخدمات",
+    description: "تصفح جميع الخدمات المنشورة على إنالة في مكان واحد.",
+    icon: "FaLayerGroup",
+    options: [],
+  },
+  {
+    id: "admin-services",
+    title: "الخدمات الإدارية والتنظيمية",
+    description: "إسناد إداري وتنظيم وتشغيل مكتبي للشركات دون توظيف دائم.",
+    icon: "FaBriefcase",
+    options: ["إدخال بيانات", "إدارة حسابات", "تنظيم ملفات"],
+  },
+  {
+    id: "hr-services",
+    title: "الموارد البشرية / شؤون الموظفين",
+    description: "حلول موارد بشرية: هيكلة، توظيف، وسياسات شؤون الموظفين.",
+    icon: "FaUsers",
+    options: ["كتابة سيرة ذاتية", "استشارات HR", "توظيف"],
+  },
+  {
+    id: "finance-accounting",
+    title: "المالية والمحاسبة",
+    description: "محاسبة، دراسات جدوى، وتحليل مالي لدعم قرارات منشأتك.",
+    icon: "FaCalculator",
+    options: ["محاسبة", "دراسة جدوى", "تحليل مالي"],
+  },
+  {
+    id: "legal-governance",
+    title: "الحوكمة والخدمات القانونية",
+    description: "صياغة عقود واستشارات قانونية وحوكمة للشركات.",
+    icon: "FaScaleUnbalanced",
+    options: ["صياغة عقود", "استشارات قانونية", "حوكمة شركات"],
+  },
+  {
+    id: "marketing-media",
+    title: "التسويق والإعلام",
+    description: "تسويق رقمي ومحتوى وحملات تناسب الشركات والجمعيات.",
+    icon: "FaBullhorn",
+    options: ["إدارة سوشيال ميديا", "كتابة محتوى", "تصميم إعلانات"],
+  },
+  {
+    id: "tech-info",
+    title: "التكنولوجيا والمعلومات",
+    description: "تطوير مواقع وأنظمة ودعم فني يخدم التشغيل الإداري.",
+    icon: "FaLaptopCode",
+    options: ["برمجة مواقع", "تطبيقات موبايل", "دعم فني"],
+  },
+  {
+    id: "training-capacity",
+    title: "التدريب وبناء القدرات",
+    description: "حقائب ودورات لرفع كفاءة الكوادر الإدارية والمهنية.",
+    icon: "FaChalkboardTeacher",
+    options: ["دورات تدريبية", "حقائب تدريبية", "توجيه مهني"],
+  },
+  {
+    id: "logistics-support",
+    title: "خدمات الدعم اللوجستي",
+    description: "تنسيق شحن وتخزين ودعم سلاسل الإمداد للمنشآت.",
+    icon: "FaTruck",
+    options: ["شحن", "تخزين", "توصيل"],
+  },
+  {
+    id: "financial-sustainability",
+    title: "تنمية الموارد المالية والاستدامة",
+    description: "مقترحات تمويل واستدامة مالية للجمعيات والقطاع غير الربحي.",
+    icon: "FaHandHoldingDollar",
+    options: ["جمع تبرعات", "خطط استدامة", "كتابة مقترحات"],
+  },
+  {
+    id: "e-services",
+    title: "الخدمات الإلكترونية",
+    description: "معاملات إلكترونية وتحول رقمي تشغيلي للمنشآت.",
+    icon: "FaGlobe",
+    options: ["تحويل رقمي", "أتمتة", "خدمات سحابية"],
+  },
+  {
+    id: "project-management",
+    title: "إدارة المشاريع والإسناد الحكومي",
+    description: "إدارة مشاريع، مناقصات، وتقارير إنجاز وإسناد منظم.",
+    icon: "FaBuilding",
+    options: ["إدارة مشاريع", "مناقصات", "تقارير إنجاز"],
+  },
+  {
+    id: "Other",
+    title: "خدمات أخرى",
+    description: "خدمات متنوعة خارج التصنيفات الرئيسية — أو اطلب خدمة مخصصة.",
+    icon: "FaBoxesStacked",
+    options: ["خدمات متنوعة", "أخرى"],
+  },
+];

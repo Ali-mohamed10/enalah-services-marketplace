@@ -1,0 +1,100 @@
+# Robots.txt for Enalah Platform (https://enalink.sa)
+# Public content is crawlable. Private/authenticated areas are disallowed for indexing.
+# Note: robots.txt is not access control — authentication still protects private data.
+#
+# Sitemaps (same-domain only for Google Search Console submission):
+# - Static (build): https://enalink.sa/sitemap.xml
+# - Live (proxied to Vercel): https://enalink.sa/sitemap-live.xml
+# Prefer submitting sitemap-live.xml in GSC for freshness.
+
+User-agent: *
+Allow: /
+
+# Private / authenticated surfaces (do not index)
+Disallow: /admin/
+Disallow: /chat/
+Disallow: /messages
+Disallow: /wallet
+Disallow: /favorites
+Disallow: /orders
+Disallow: /notifications
+Disallow: /payment-success
+Disallow: /payment-failed
+Disallow: /deferred-payment/
+Disallow: /service/create
+Disallow: /service/edit/
+Disallow: /auth/
+Disallow: /verify-email
+Disallow: /search
+
+# Firebase hosting internals
+Disallow: /__/
+
+# Public content (explicit allow for clarity; does not override broader Disallow matches)
+Allow: /categories
+Allow: /category/
+Allow: /service/
+Allow: /user/
+Allow: /community
+Allow: /blog
+Allow: /blog/
+Allow: /missing-services
+Allow: /contact
+Allow: /complaints-suggestions
+Allow: /privacy
+Allow: /terms
+Allow: /copyright
+Allow: /refund-policy
+Allow: /shipping-policy
+Allow: /complaints-policy
+
+# Brand / SEO assets
+Allow: /favicon.png
+Allow: /favicon.ico
+Allow: /logo.webp
+Allow: /og-image.jpg
+Allow: /og-image.png
+Allow: /manifest.json
+Allow: /sitemap.xml
+Allow: /sitemap-live.xml
+
+# -------------------------------------------------------------
+# Googlebot-Image
+# -------------------------------------------------------------
+User-agent: Googlebot-Image
+Allow: /
+Allow: /*.webp
+Allow: /*.avif
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.svg
+Allow: /*.ico
+Allow: /assets/
+
+# -------------------------------------------------------------
+# Googlebot
+# -------------------------------------------------------------
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /chat/
+Disallow: /messages
+Disallow: /wallet
+Disallow: /favorites
+Disallow: /orders
+Disallow: /notifications
+Disallow: /payment-success
+Disallow: /payment-failed
+Disallow: /deferred-payment/
+Disallow: /service/create
+Disallow: /service/edit/
+Disallow: /auth/
+Disallow: /verify-email
+Disallow: /search
+
+# -------------------------------------------------------------
+# Sitemaps (must be on enalink.sa for GSC property submission)
+# -------------------------------------------------------------
+Sitemap: https://enalink.sa/sitemap.xml
+Sitemap: https://enalink.sa/sitemap-live.xml

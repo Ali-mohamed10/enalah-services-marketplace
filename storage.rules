@@ -1,0 +1,86 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+
+    /**
+     * SEO / marketplace media: public READ so Googlebot, social crawlers,
+     * and download URLs work without depending on ephemeral access tokens.
+     * WRITE remains authenticated (+ size limits).
+     *
+     * Private paths (chat, identity verification, service verification docs)
+     * stay auth-only.
+     */
+
+    // ── Public: seller avatars ──────────────────────────────────────────
+    match /profile-images/{userId}/{fileName} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.auth.uid == userId
+                   && request.resource.size < 2 * 1024 * 1024;
+    }
+
+    // ── Public: service cover images ────────────────────────────────────
+    match /services/{serviceId}/cover.webp {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // ── Public: service gallery ─────────────────────────────────────────
+    match /services/{serviceId}/gallery/{fileName} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // ── Private: service verification documents (not for SEO/indexing) ──
+    match /services/{serviceId}/verification.webp {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // Other files under services/ (future paths) — auth read by default
+    match /services/{serviceId}/{fileName} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // ── Public: community feed attachments ──────────────────────────────
+    match /community/{postId}/{allPaths=**} {
+      allow read: if true;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // ── Private: chat attachments ───────────────────────────────────────
+    match /chat/{chatId}/{allPaths=**} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.resource.size < 25 * 1024 * 1024;
+    }
+
+    // ── Private: identity / deferred-payment verification docs ──────────
+    // Path A: verification/{userId}/doc_...
+    match /verification/{userId}/{allPaths=**} {
+      allow read: if request.auth != null
+                  && request.auth.uid == userId;
+      allow write: if request.auth != null
+                   && request.auth.uid == userId
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // Path B: verification/{flatFile} (e.g. deferred payment uploads)
+    match /verification/{fileName} {
+      allow read: if request.auth != null;
+      allow write: if request.auth != null
+                   && request.resource.size < 5 * 1024 * 1024;
+    }
+
+    // Deny everything else by default (no open catch-all)
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

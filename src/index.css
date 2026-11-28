@@ -1,0 +1,614 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   Performance: font-display swap prevents FOIT
+   (Flash of Invisible Text = render blocking)
+   ========================================== */
+@font-face {
+  font-display: swap;
+}
+
+/* =========================================
+   Root Color System (CSS Variables)
+   - All colors defined as HSL tuples (no hsl())
+   - Tailwind will map them in the @theme block below
+   ========================================= */
+
+:root {
+  /* -----------------------------------------
+     Brand / Primary Palette - Main Site Colors
+     - #558baf (Light Blue) - Main primary color
+     - #0e3359 (Dark Blue) - Deep accent color
+     - Used for main actions, links, and highlights
+     ----------------------------------------- */
+  --palette-primary: 201 45% 38%; /* Darkened for accessibility (was 201 37% 52%) */
+  --palette-primary-soft: 201 37% 95%; /* Subtle primary background */
+  --palette-primary-muted: 207 73% 20%; /* Deep primary #0e3359 (hover/active) */
+  --palette-primary-foreground: 0 0% 100%; /* Text/icons on primary */
+
+  /* -----------------------------------------
+     Secondary Palette
+     - Strong teal/green for secondary emphasis
+     - Used for secondary actions, stats, accents
+     ----------------------------------------- */
+  --palette-secondary: 164 50% 34%; /* Main secondary */
+  --palette-secondary-soft: 158 68% 94%; /* Soft secondary background */
+  --palette-secondary-muted: 165 40% 24%; /* Hover / active states */
+  --palette-secondary-foreground: 210 40% 98%; /* Text/icons on secondary */
+
+  /* -----------------------------------------
+     Accent Palette
+     - Premium golden accent
+     - Use sparingly for badges, highlights, KPI
+     ----------------------------------------- */
+  --palette-accent: 42 90% 55%; /* Gold accent */
+  --palette-accent-soft: 42 96% 93%; /* Soft accent background */
+  --palette-accent-muted: 35 75% 35%; /* Accent hover/active */
+  --palette-accent-foreground: 222 47% 11%; /* Text/icons on accent */
+
+  /* -----------------------------------------
+     Semantic Status Colors
+     - Success, warning, danger
+     - Designed for high contrast on light surfaces
+     ----------------------------------------- */
+  --palette-success: 142 50% 36%; /* Confirmed, completed */
+  --palette-success-soft: 142 60% 96%; /* Success background (alerts, tags) */
+  --palette-success-border: 142 35% 55%; /* Borders / outlines */
+
+  --palette-warning: 38 92% 50%; /* Caution, pending */
+  --palette-warning-soft: 40 100% 96%; /* Warning background */
+  --palette-warning-border: 38 80% 55%; /* Warning border */
+
+  --palette-danger: 0 72% 50%; /* Errors, destructive actions */
+  --palette-danger-soft: 0 85% 96%; /* Danger background */
+  --palette-danger-border: 0 65% 55%; /* Danger border */
+
+  /* -----------------------------------------
+     Backgrounds & Surfaces (Light Mode)
+     - Base for pages, cards, panels and inputs
+     ----------------------------------------- */
+  --palette-bg-body: 210 40% 98%; /* Main page background */
+  --palette-bg-muted: 210 40% 96%; /* Subtle sections, sidebars */
+  --palette-surface: 0 0% 100%; /* Cards, panels, modals */
+  --palette-surface-alt: 210 40% 97%; /* Alternate card background */
+  --palette-surface-elevated: 210 40% 99%; /* Slightly elevated surfaces */
+
+  --palette-border-subtle: 210 28% 90%; /* Subtle dividers, card borders */
+  --palette-border-strong: 215 20% 65%; /* Strong borders for tables, inputs */
+
+  /* -----------------------------------------
+     Text / Foreground Colors (Light Mode)
+     - Optimized for Arabic + Latin text
+     ----------------------------------------- */
+  --palette-text-main: 222 47% 11%; /* Primary text (titles, body) */
+  --palette-text-muted: 215 18% 35%; /* Secondary text, labels */
+  --palette-text-soft: 215 15% 50%; /* Tertiary text, meta info */
+  --palette-text-on-muted: 222 47% 11%; /* Text on muted backgrounds */
+  --palette-text-on-dark: 210 40% 98%; /* Text on dark backgrounds */
+
+  /* -----------------------------------------
+     Neutral Gray Scale
+     - Unified across UI (borders, backgrounds, text)
+     - gray-50 → gray-900
+     ----------------------------------------- */
+  --palette-gray-50: 210 40% 98%;
+  --palette-gray-100: 210 40% 96%;
+  --palette-gray-200: 214 32% 91%;
+  --palette-gray-300: 213 27% 84%;
+  --palette-gray-400: 215 20% 45%; /* Darkened for accessibility (was 65%) */
+  --palette-gray-500: 215 18% 38%; /* Darkened for accessibility (was 50%) */
+  --palette-gray-600: 215 20% 40%;
+  --palette-gray-700: 215 25% 27%;
+  --palette-gray-800: 217 33% 17%;
+  --palette-gray-900: 222 47% 11%;
+}
+
+/* =========================================
+   Tailwind @theme Mapping
+   - Exposes palette variables as Tailwind colors
+   - Usage examples:
+     text-primary, bg-secondary-soft, border-gray-200,
+     bg-background, text-foreground, etc.
+   ========================================= */
+@theme {
+  /* -----------------------------------------
+     Brand Colors (Tailwind color tokens)
+     ----------------------------------------- */
+  --color-primary: hsl(var(--palette-primary));
+  --color-primary-soft: hsl(var(--palette-primary-soft));
+  --color-primary-muted: hsl(var(--palette-primary-muted));
+  --color-primary-foreground: hsl(var(--palette-primary-foreground));
+
+  /* Brand main convenience aliases */
+  --color-main: hsl(var(--palette-primary));
+  --color-main-soft: hsl(var(--palette-primary-soft));
+  --color-main-muted: hsl(var(--palette-primary-muted));
+
+  --color-secondary: hsl(var(--palette-secondary));
+  --color-secondary-soft: hsl(var(--palette-secondary-soft));
+  --color-secondary-muted: hsl(var(--palette-secondary-muted));
+  --color-secondary-foreground: hsl(var(--palette-secondary-foreground));
+
+  --color-accent: hsl(var(--palette-accent));
+  --color-accent-soft: hsl(var(--palette-accent-soft));
+  --color-accent-muted: hsl(var(--palette-accent-muted));
+  --color-accent-foreground: hsl(var(--palette-accent-foreground));
+
+  /* -----------------------------------------
+     Semantic Colors (statuses)
+     ----------------------------------------- */
+  --color-success: hsl(var(--palette-success));
+  --color-success-soft: hsl(var(--palette-success-soft));
+  --color-success-border: hsl(var(--palette-success-border));
+
+  --color-warning: hsl(var(--palette-warning));
+  --color-warning-soft: hsl(var(--palette-warning-soft));
+  --color-warning-border: hsl(var(--palette-warning-border));
+
+  --color-danger: hsl(var(--palette-danger));
+  --color-danger-soft: hsl(var(--palette-danger-soft));
+  --color-danger-border: hsl(var(--palette-danger-border));
+
+  /* -----------------------------------------
+     Background / Surface / Border Tokens
+     - For layout & container styling
+     ----------------------------------------- */
+  --color-background: hsl(var(--palette-bg-body)); /* bg-background */
+  --color-background-muted: hsl(
+    var(--palette-bg-muted)
+  ); /* bg-background-muted */
+  --color-surface: hsl(var(--palette-surface)); /* bg-surface */
+  --color-surface-alt: hsl(var(--palette-surface-alt)); /* bg-surface-alt */
+  --color-surface-elevated: hsl(
+    var(--palette-surface-elevated)
+  ); /* bg-surface-elevated */
+
+  --color-border-subtle: hsl(
+    var(--palette-border-subtle)
+  ); /* border-border-subtle */
+  --color-border-strong: hsl(
+    var(--palette-border-strong)
+  ); /* border-border-strong */
+
+  /* -----------------------------------------
+     Text / Foreground Tokens
+     - For typography & icons
+     ----------------------------------------- */
+  --color-foreground: hsl(var(--palette-text-main)); /* text-foreground */
+  --color-foreground-muted: hsl(
+    var(--palette-text-muted)
+  ); /* text-foreground-muted */
+  --color-foreground-soft: hsl(
+    var(--palette-text-soft)
+  ); /* text-foreground-soft */
+  --color-foreground-on-muted: hsl(var(--palette-text-on-muted));
+  --color-foreground-on-dark: hsl(var(--palette-text-on-dark));
+
+  /* -----------------------------------------
+     Neutral Grays (Tailwind-compatible scale)
+     - Use as text-gray-600, bg-gray-100, border-gray-200, etc.
+     ----------------------------------------- */
+  --color-gray-50: hsl(var(--palette-gray-50));
+  --color-gray-100: hsl(var(--palette-gray-100));
+  --color-gray-200: hsl(var(--palette-gray-200));
+  --color-gray-300: hsl(var(--palette-gray-300));
+  --color-gray-400: hsl(var(--palette-gray-400));
+  --color-gray-500: hsl(var(--palette-gray-500));
+  --color-gray-600: hsl(var(--palette-gray-600));
+  --color-gray-700: hsl(var(--palette-gray-700));
+  --color-gray-800: hsl(var(--palette-gray-800));
+  --color-gray-900: hsl(var(--palette-gray-900));
+}
+
+/* =========================================
+   Custom Scrollbar Utilities
+   - Thin, modern scrollbar for overflow containers
+   - Works with Firefox and Webkit browsers
+   ========================================= */
+
+/* Firefox scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(var(--palette-gray-300)) hsl(var(--palette-gray-100));
+}
+
+/* Webkit browsers (Chrome, Safari, Edge) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--palette-gray-100));
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--palette-gray-300));
+  border-radius: 10px;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--palette-gray-400));
+}
+
+/* Utility classes for scrollbar customization */
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.scrollbar-thumb-slate-300::-webkit-scrollbar-thumb {
+  background: hsl(var(--palette-gray-300));
+}
+
+.scrollbar-track-slate-100::-webkit-scrollbar-track {
+  background: hsl(var(--palette-gray-100));
+}
+
+.hover\:scrollbar-thumb-slate-400:hover::-webkit-scrollbar-thumb {
+  background: hsl(var(--palette-gray-400));
+}
+
+/* ==========================================
+   Hero Section: CSS fade-in-up animation
+   Replaces framer-motion on the LCP element
+   — zero JS overhead, renders immediately
+   ========================================== */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animate {
+  animation: heroFadeUp 0.7s ease-out both;
+}
+
+/* ==========================================
+   Content Visibility: skip paint for off-screen
+   sections until they scroll into view.
+   Reserves min-height to prevent CLS.
+   ========================================== */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 400px;
+}
+
+/* ==========================================
+   Skeleton shimmer animation
+   ========================================== */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* ==========================================
+   Header menu item slide-in animation
+   Replaces framer-motion stagger on nav links
+   ========================================== */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ==========================================
+   Blob floating animation for Hero bg shapes
+   ========================================== */
+@keyframes blob {
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* ==========================================
+   Fade + Scale animation for category cards
+   Replaces framer-motion whileInView
+   ========================================== */
+@keyframes fadeScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ==========================================
+   Fade Up animation for feature cards
+   Replaces framer-motion whileInView
+   ========================================== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   Toast and Modal Animations
+   ========================================== */
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -20px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes toastOut {
+  from {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -20px);
+  }
+}
+
+.animate-toast-in {
+  animation: toastIn 0.3s ease-out forwards;
+}
+
+.animate-toast-out {
+  animation: toastOut 0.3s ease-in forwards;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalIn 0.2s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.4s ease-out both;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-down {
+  animation: fadeDown 0.4s ease-out both;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55) both;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Image rendering for smooth, crisp image previews without pixelation */
+.img-sharp {
+  image-rendering: auto;
+  image-rendering: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================
+   Amber / Gold Highlight & Badge Utilities (#f69e20)
+   Custom classes for premium badges, trust highlights,
+   and glowing callouts across platform sections
+   ========================================== */
+
+/* Full badge / pill with amber glow (For dark backgrounds like Hero & Promos) */
+.badge-amber-glow {
+  background-color: rgba(246, 158, 32, 0.22);
+  border: 1px solid rgba(246, 158, 32, 0.45);
+  color: #f69e20;
+  box-shadow: 0 0 16px rgba(246, 158, 32, 0.2);
+}
+
+/* Amber badge for light / white surfaces with exact #f69e20 */
+.badge-amber-light {
+  background-color: rgba(246, 158, 32, 0.12);
+  border: 1px solid rgba(246, 158, 32, 0.35);
+  color: #d97706; /* rich contrast for readability on light */
+  font-weight: 600;
+}
+
+/* Subtle amber highlight background (#f69e20) */
+.bg-amber-highlight {
+  background-color: rgba(246, 158, 32, 0.15) !important;
+}
+
+/* Amber text highlight (#f69e20) */
+.text-amber-highlight {
+  color: #f69e20 !important;
+}
+
+/* Amber text for light backgrounds */
+.text-amber-dark {
+  color: #d97706 !important;
+}
+
+/* Amber border highlight (#f69e20) */
+.border-amber-highlight {
+  border-color: rgba(246, 158, 32, 0.35) !important;
+}
+
+/* Amber ambient glow shadow */
+.shadow-amber-glow {
+  box-shadow: 0 0 20px rgba(246, 158, 32, 0.25) !important;
+}
+
+/* ==========================================
+   Brand Blue / Steel Blue Highlight Utilities (#558baf)
+   Custom classes for trust badges, security highlights,
+   and pill tags across platform sections
+   ========================================== */
+
+/* Full badge / pill with glassmorphism and blue glow (For dark backgrounds) */
+.badge-steel-blue-glow {
+  background-color: rgba(85, 139, 175, 0.2);
+  border: 1px solid rgba(85, 139, 175, 0.4);
+  color: #558baf;
+  box-shadow: 0 0 20px rgba(85, 139, 175, 0.25);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+/* Blue badge for light / white surfaces with exact #558baf */
+.badge-steel-blue-light {
+  background-color: rgba(85, 139, 175, 0.12);
+  border: 1px solid rgba(85, 139, 175, 0.35);
+  color: #346888; /* rich contrast for readability on light */
+  font-weight: 600;
+}
+
+/* Subtle blue highlight background (#558baf) */
+.bg-steel-blue-highlight {
+  background-color: rgba(85, 139, 175, 0.12) !important;
+}
+
+/* Blue text highlight (#558baf) */
+.text-steel-blue {
+  color: #558baf !important;
+}
+
+/* Blue text for light backgrounds (#346888) */
+.text-steel-blue-dark {
+  color: #346888 !important;
+}
+
+/* Blue border highlight (#558baf) */
+.border-steel-blue-highlight {
+  border-color: rgba(85, 139, 175, 0.35) !important;
+}
+
+/* Blue ambient glow shadow */
+.shadow-steel-blue-glow {
+  box-shadow: 0 0 20px rgba(85, 139, 175, 0.25) !important;
+}
+
+/* ==========================================
+   Infinite Horizontal Marquee (Pure CSS / Zero JS Bundle)
+   ========================================== */
+@keyframes marquee-rtl {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.animate-marquee-rtl {
+  display: flex;
+  width: max-content;
+  animation: marquee-rtl 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-rtl:hover {
+  animation-play-state: paused;
+}
+
+
+
