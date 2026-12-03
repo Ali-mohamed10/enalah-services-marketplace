@@ -27,13 +27,35 @@ const VerifyEmail = () => {
 
   // Target navigation handler for Identity Verification step
   const handleProceedToIdentity = useCallback(
-    (overrideUser = null) => {
+    async (overrideUser = null) => {
       const uInfo = overrideUser || verifiedUserInfo;
+      let activeUser = user;
+      if (!activeUser) {
+        try {
+          const { data } = await supabase.auth.getSession();
+          activeUser = data?.session?.user || null;
+        } catch {
+          activeUser = null;
+        }
+      }
+
+      if (!activeUser) {
+        const emailParam = uInfo?.email
+          ? `&email=${encodeURIComponent(uInfo.email)}`
+          : "";
+        navigate(
+          `/auth/signin?verified=true&redirect=verify-identity${emailParam}`,
+          { replace: true },
+        );
+        return;
+      }
+
       const targetUsername =
         userData?.username ||
         uInfo?.username ||
         user?.displayName ||
         uInfo?.id ||
+        activeUser?.id ||
         user?.uid;
 
       if (targetUsername) {

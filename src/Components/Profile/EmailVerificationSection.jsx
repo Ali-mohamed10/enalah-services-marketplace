@@ -10,11 +10,12 @@ const EmailVerificationSection = ({
   isOwnProfile,
   onVerified,
   initialVerified,
+  initialCooldown = 0,
 }) => {
   const [emailVerified, setEmailVerified] = useState(false);
   const [loading, setLoading] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
-  const [cooldown, setCooldown] = useState(0);
+  const [cooldown, setCooldown] = useState(initialCooldown);
 
   useEffect(() => {
     if (!userId) return;

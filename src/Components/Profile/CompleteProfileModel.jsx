@@ -65,7 +65,12 @@ const CompleteProfileModal = ({ isOpen, onClose, user, onUpdate }) => {
       return;
     }
 
-    // حد أقصى 10 ميجابايت للملف الأصلي
+    // حد أقصى 10 ميجابايت للصور (يتم ضغطها)، و5 ميجابايت لملفات PDF (حد السيرفر)
+    if (isPdf && file.size > 5 * 1024 * 1024) {
+      setUploadError("حجم ملف PDF يجب ألا يتجاوز 5 ميجابايت");
+      return;
+    }
+
     if (file.size > 10 * 1024 * 1024) {
       setUploadError("حجم الملف يجب ألا يتجاوز 10 ميجابايت");
       return;
@@ -135,7 +140,12 @@ const CompleteProfileModal = ({ isOpen, onClose, user, onUpdate }) => {
           documentUrl = await uploadFile(documentFile, path);
         } catch (uploadErr) {
           console.error("Document upload to storage failed:", uploadErr);
-          toast.error("فشل رفع المستند إلى السيرفر. يرجى المحاولة لاحقاً.");
+          const msg = uploadErr?.message?.toLowerCase() || "";
+          if (msg.includes("maximum allowed size") || msg.includes("too large") || uploadErr?.statusCode === "413") {
+            toast.error("حجم المستند يتجاوز الحد المسموح به (5 ميجابايت). يرجى تصغير الملف والمحاولة مجدداً.");
+          } else {
+            toast.error("فشل رفع المستند إلى السيرفر. يرجى المحاولة لاحقاً.");
+          }
           return;
         }
       }

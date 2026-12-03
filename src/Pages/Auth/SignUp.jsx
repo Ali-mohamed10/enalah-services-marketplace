@@ -133,7 +133,7 @@ const SignUp = () => {
                   تأكيد البريد الإلكتروني
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-500 max-w-md mx-auto">
-                  أرسلنا رابط التحقق إلى بريدك الإلكتروني. يرجى تفعيله ثم الضغط على المتابعة.
+                  أرسلنا رابط التحقق إلى بريدك الإلكتروني للتو. يرجى مراجعة البريد الوارد أو البريد غير الهام (Spam) وتفعيله للمتابعة.
                 </p>
               </div>
 
@@ -143,6 +143,7 @@ const SignUp = () => {
                 email={signedUpUser.email}
                 isOwnProfile={true}
                 initialVerified={false}
+                initialCooldown={60}
                 onVerified={() => {
                   setTimeout(() => {
                     setCurrentStep(3);

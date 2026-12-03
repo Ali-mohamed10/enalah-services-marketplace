@@ -84,6 +84,12 @@ const SignIn = () => {
           تسجيل الدخول
         </h1>
 
+        {searchParams.get("verified") === "true" && (
+          <div className="mb-4 p-3 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm text-right">
+            تم تأكيد بريدك الإلكتروني بنجاح! سجّل الدخول الآن لإكمال توثيق حسابك.
+          </div>
+        )}
+
         {error && <FormError message={error} />}
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">

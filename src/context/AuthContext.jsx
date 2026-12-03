@@ -45,10 +45,31 @@ const getCachedUserData = () => {
   }
 };
 
+const hasStoredSupabaseSession = () => {
+  try {
+    if (typeof localStorage === "undefined") return false;
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith("sb-") && k.endsWith("-auth-token")) {
+        const raw = localStorage.getItem(k);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed?.refresh_token || parsed?.access_token) return true;
+        }
+      }
+    }
+  } catch {
+    /* ignore */
+  }
+  return false;
+};
+
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(getCachedAuthUser);
   const [userData, setUserData] = useState(getCachedUserData);
-  const [isLoading, setIsLoading] = useState(() => !getCachedAuthUser());
+  const [isLoading, setIsLoading] = useState(
+    () => !(getCachedAuthUser() && getCachedUserData()),
+  );
 
   useEffect(() => {
     let isMounted = true;
@@ -56,24 +77,34 @@ export function AuthProvider({ children }) {
     let profileChannel = null;
     let presenceTimerId = null;
     let authResolved = false;
+    let activeUserId = null;
 
+    // Failsafe timeout only unlocks UI if no valid stored session exists;
+    // never wipe an existing Supabase session on slow mobile/token refresh.
     const timeoutId = setTimeout(() => {
-      if (!isMounted) return;
-      if (!authResolved) {
+      if (!isMounted || authResolved) return;
+      if (hasStoredSupabaseSession()) {
         console.warn(
-          "Auth timeout: Supabase did not respond in time. Treating as unauthenticated.",
+          "Auth check is taking longer than expected; preserving stored session while Supabase resolves.",
         );
-        setUser(null);
-        setUserData(null);
-        setIsLoading(false);
-        try {
-          localStorage.removeItem(CACHE_KEYS.AUTH_USER);
-          localStorage.removeItem(CACHE_KEYS.USER_DATA);
-        } catch {
-          /* ignore */
+        if (getCachedAuthUser() && getCachedUserData()) {
+          setIsLoading(false);
         }
+        return;
       }
-    }, 3000);
+      console.warn(
+        "Auth timeout: No stored session found. Treating as unauthenticated.",
+      );
+      setUser(null);
+      setUserData(null);
+      setIsLoading(false);
+      try {
+        localStorage.removeItem(CACHE_KEYS.AUTH_USER);
+        localStorage.removeItem(CACHE_KEYS.USER_DATA);
+      } catch {
+        /* ignore */
+      }
+    }, 10000);
 
     const cacheAuth = (adapted) => {
       try {
@@ -143,7 +174,8 @@ export function AuthProvider({ children }) {
           if (!isMounted) return;
           if (error) {
             console.error("Error loading profile:", error);
-            setUserData(null);
+            // Preserve existing/cached profile on transient network errors
+            setUserData((prev) => prev || getCachedUserData());
             setIsLoading(false);
             return;
           }
@@ -160,39 +192,54 @@ export function AuthProvider({ children }) {
             /* ignore */
           }
 
-          const {
-            data: { user: fresh },
-          } = await supabase.auth.getUser();
-          if (!isMounted) return;
-          const isOAuth =
-            fresh?.app_metadata?.provider === "google" ||
-            fresh?.app_metadata?.provider === "apple" ||
-            fresh?.app_metadata?.provider === "github";
-          if (isOAuth && mapped && !mapped.emailVerified) {
-            await supabase
-              .from("profiles")
-              .update({ email_verified: true })
-              .eq("id", userId);
+          try {
+            const {
+              data: { user: fresh },
+            } = await supabase.auth.getUser();
+            if (!isMounted) return;
+            const isOAuth =
+              fresh?.app_metadata?.provider === "google" ||
+              fresh?.app_metadata?.provider === "apple" ||
+              fresh?.app_metadata?.provider === "github";
+            if (isOAuth && mapped && !mapped.emailVerified) {
+              await supabase
+                .from("profiles")
+                .update({ email_verified: true })
+                .eq("id", userId);
+            }
+          } catch (userCheckErr) {
+            console.warn("Background OAuth verification sync skipped:", userCheckErr);
+          } finally {
+            if (isMounted) setIsLoading(false);
           }
+        })
+        .catch((err) => {
+          console.error("Unexpected profile fetch error:", err);
+          if (!isMounted) return;
+          setUserData((prev) => prev || getCachedUserData());
           setIsLoading(false);
         });
     };
 
-    const handleSession = (session) => {
+    const handleSession = (session, event = "INITIAL_SESSION") => {
       if (!isMounted) return;
       authResolved = true;
       clearTimeout(timeoutId);
 
-      if (cleanupPresence) {
-        cleanupPresence();
-        cleanupPresence = null;
-      }
-
       const adapted = adaptAuthUser(session?.user ?? null);
-      setUser(adapted);
-      cacheAuth(adapted);
 
       if (!adapted) {
+        activeUserId = null;
+        if (cleanupPresence) {
+          cleanupPresence();
+          cleanupPresence = null;
+        }
+        if (presenceTimerId) {
+          clearTimeout(presenceTimerId);
+          presenceTimerId = null;
+        }
+        setUser(null);
+        cacheAuth(null);
         setUserData(null);
         setIsLoading(false);
         if (profileChannel) {
@@ -200,6 +247,32 @@ export function AuthProvider({ children }) {
           profileChannel = null;
         }
         return;
+      }
+
+      // Skip tearing down subscriptions/state on token refresh or duplicate init for the same user
+      if (activeUserId === adapted.uid && event !== "USER_UPDATED") {
+        cacheAuth(adapted);
+        setUser((prev) => {
+          if (
+            prev &&
+            prev.id === adapted.id &&
+            prev.email === adapted.email &&
+            prev.emailVerified === adapted.emailVerified
+          ) {
+            return prev;
+          }
+          return adapted;
+        });
+        return;
+      }
+
+      activeUserId = adapted.uid;
+      setUser(adapted);
+      cacheAuth(adapted);
+
+      if (cleanupPresence) {
+        cleanupPresence();
+        cleanupPresence = null;
       }
 
       subscribeProfile(adapted.uid);
@@ -214,14 +287,40 @@ export function AuthProvider({ children }) {
       }, 5000);
     };
 
-    supabase.auth.getSession().then(({ data: { session } }) => {
-      if (isMounted) handleSession(session);
-    });
+    supabase.auth
+      .getSession()
+      .then(({ data: { session }, error }) => {
+        if (!isMounted) return;
+        if (error) {
+          console.warn("getSession returned error:", error);
+          if (hasStoredSupabaseSession()) {
+            authResolved = true;
+            clearTimeout(timeoutId);
+            setIsLoading(false);
+            return;
+          }
+        }
+        handleSession(session, "INITIAL_SESSION");
+      })
+      .catch((err) => {
+        console.warn("getSession failed:", err);
+        if (!isMounted) return;
+        if (hasStoredSupabaseSession()) {
+          authResolved = true;
+          clearTimeout(timeoutId);
+        }
+        setIsLoading(false);
+      });
 
     const {
       data: { subscription },
-    } = supabase.auth.onAuthStateChange((_event, session) => {
-      if (isMounted) handleSession(session);
+    } = supabase.auth.onAuthStateChange((event, session) => {
+      if (!isMounted) return;
+      if (event === "SIGNED_OUT") {
+        handleSession(null, event);
+        return;
+      }
+      handleSession(session, event);
     });
 
     return () => {
