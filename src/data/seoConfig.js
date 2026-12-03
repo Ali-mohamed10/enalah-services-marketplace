@@ -1241,7 +1241,7 @@ export const generateServiceSchema = (service, owner) => {
 
   const priceNum = Number(service.price);
   const isPublished = !service.status || service.status === "published";
-  if (Number.isFinite(priceNum) && priceNum >= 0) {
+  if (Number.isFinite(priceNum) && priceNum > 0) {
     schema.offers = {
       "@type": "Offer",
       price: String(priceNum),

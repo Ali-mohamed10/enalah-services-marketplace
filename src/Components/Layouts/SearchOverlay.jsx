@@ -184,15 +184,24 @@ export default function SearchOverlay({ onClose, isOpen }) {
                         </div>
                       </div>
                       <div className="flex items-center gap-1.5 shrink-0 pl-1">
-                        <span className="text-xs font-bold text-green-600">
-                          {isNaN(Number(service.price))
-                            ? service.price === "تطوع" ? "مجانية" : "اتصال"
-                            : `${Number(calculateOrderPricing(service.price, 0).buyerBasePrice.toFixed(2))}`
+                        {(() => {
+                          const p = calculateOrderPricing(service.price, 0);
+                          if (p.isText) {
+                            return (
+                              <span className="text-xs font-bold text-green-600">
+                                {p.originalPrice === "تطوع" ? "مجانية" : "اتصال"}
+                              </span>
+                            );
                           }
-                        </span>
-                        {!isNaN(Number(service.price)) && (
-                          <SARIconSmall className="text-green-600 fill-current" />
-                        )}
+                          return (
+                            <>
+                              <span className="text-xs font-bold text-green-600">
+                                {Number(p.buyerBasePrice.toFixed(2))}
+                              </span>
+                              <SARIconSmall className="text-green-600 fill-current" />
+                            </>
+                          );
+                        })()}
                       </div>
                     </div>
                   ))}

@@ -115,13 +115,13 @@ const ServiceCard = memo(
     const isOwner = user?.uid === service?.userId;
     const userIsAdmin = isAdmin(userData);
     const canViewStats = isOwner || userIsAdmin;
-    const isTextPrice = isNaN(Number(service?.price));
     const pricing = useMemo(
       () => calculateOrderPricing(service?.price, 0),
       [service?.price],
     );
+    const isTextPrice = pricing.isText;
     const displayPrice = isTextPrice
-      ? service?.price || "التواصل أولاً"
+      ? pricing.originalPrice || "التواصل أولاً"
       : isOwner
         ? pricing.originalPrice
         : pricing.buyerBasePrice;

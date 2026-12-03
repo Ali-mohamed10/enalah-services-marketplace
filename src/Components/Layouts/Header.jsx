@@ -432,13 +432,18 @@ export default function Header() {
                     >
                       <span className="truncate flex-1 hover:text-main">{service.title}</span>
                       <span className="flex items-center gap-1 text-green-600 font-bold shrink-0">
-                        {isNaN(Number(service.price))
-                          ? service.price === "تطوع" ? "مجانية" : "اتصال"
-                          : `${Number(calculateOrderPricing(service.price, 0).buyerBasePrice.toFixed(2))}`
-                        }
-                        {!isNaN(Number(service.price)) && (
-                          <SARIconSmall className="text-green-600 fill-current" />
-                        )}
+                        {(() => {
+                          const p = calculateOrderPricing(service.price, 0);
+                          if (p.isText) {
+                            return p.originalPrice === "تطوع" ? "مجانية" : "اتصال";
+                          }
+                          return (
+                            <>
+                              {Number(p.buyerBasePrice.toFixed(2))}
+                              <SARIconSmall className="text-green-600 fill-current" />
+                            </>
+                          );
+                        })()}
                       </span>
                     </div>
                   ))}

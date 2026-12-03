@@ -100,7 +100,13 @@ const ServiceForm = ({ mode = "create", initialData = null, onSubmit, adminMode 
       setFormData({
         title: initialData.title || "",
         description: initialData.description || "",
-        price: initialData.price?.toString() || "5",
+        price:
+          initialData.price !== undefined &&
+          initialData.price !== null &&
+          Number(initialData.price) === 0 &&
+          initialData.price !== "تطوع"
+            ? "التواصل اولا"
+            : initialData.price?.toString() || "5",
         deliveryTime: initialData.deliveryTime || "يوم واحد",
         category: initialData.category || "",
         categories:
@@ -172,7 +178,13 @@ const ServiceForm = ({ mode = "create", initialData = null, onSubmit, adminMode 
         setFormData({
           title: initialData.title || "",
           description: initialData.description || "",
-          price: initialData.price?.toString() || "5",
+          price:
+          initialData.price !== undefined &&
+          initialData.price !== null &&
+          Number(initialData.price) === 0 &&
+          initialData.price !== "تطوع"
+            ? "التواصل اولا"
+            : initialData.price?.toString() || "5",
           deliveryTime: initialData.deliveryTime || "يوم واحد",
           category: initialData.category || "",
           categories:
@@ -209,8 +221,12 @@ const ServiceForm = ({ mode = "create", initialData = null, onSubmit, adminMode 
     if (formData.price === "تطوع" || formData.price === "التواصل اولا") return;
 
     const num = parseFloat(formData.price);
-    if (!isNaN(num) && num >= 0) {
-      setFormData((prev) => ({ ...prev, price: num.toFixed(2) }));
+    if (!isNaN(num)) {
+      if (num <= 0) {
+        setFormData((prev) => ({ ...prev, price: "التواصل اولا" }));
+      } else {
+        setFormData((prev) => ({ ...prev, price: num.toFixed(2) }));
+      }
     }
   };
 
@@ -478,12 +494,16 @@ const ServiceForm = ({ mode = "create", initialData = null, onSubmit, adminMode 
 
       if (finalPrice !== "تطوع" && finalPrice !== "التواصل اولا") {
         priceNum = parseFloat(finalPrice);
-        if (isNaN(priceNum)) {
+        if (isNaN(priceNum) || priceNum < 0) {
           setError("الرجاء إدخال سعر صحيح للخدمة");
           setLoading(false);
           return;
         }
-        finalPrice = priceNum.toFixed(2);
+        if (priceNum === 0) {
+          finalPrice = "التواصل اولا";
+        } else {
+          finalPrice = priceNum.toFixed(2);
+        }
       }
 
       // Generate or reuse ID client-side

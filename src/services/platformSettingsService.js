@@ -172,7 +172,13 @@ export const calculateOrderPricing = (
   discountPercentage = 0,
   settings = inMemorySettings
 ) => {
-  const isText = isNaN(Number(basePrice));
+  const numericBase = Number(basePrice);
+  const isZeroOrEmpty =
+    basePrice === null ||
+    basePrice === undefined ||
+    String(basePrice).trim() === "" ||
+    (Number.isFinite(numericBase) && numericBase <= 0);
+  const isText = isNaN(numericBase) || isZeroOrEmpty;
   const profitPct = typeof settings?.platformProfitPercentage === "number"
     ? settings.platformProfitPercentage
     : DEFAULT_FINANCIAL_SETTINGS.platformProfitPercentage;
@@ -181,12 +187,13 @@ export const calculateOrderPricing = (
     : DEFAULT_FINANCIAL_SETTINGS.vatPercentage;
 
   if (isText) {
+    const normalizedTextPrice = basePrice === "تطوع" ? "تطوع" : "التواصل اولا";
     return {
       isText: true,
-      originalPrice: basePrice,
+      originalPrice: normalizedTextPrice,
       platformProfit: 0,
       discountAmount: 0,
-      buyerBasePrice: basePrice,
+      buyerBasePrice: normalizedTextPrice,
       taxRate: 0,
       taxAmount: 0,
       totalAmount: 0,

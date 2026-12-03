@@ -14,10 +14,10 @@ const ServiceHeader = ({
   canViewStats = false,
   onOpenViewersModal,
 }) => {
-  const isTextPrice = isNaN(Number(price));
   const pricing = calculateOrderPricing(price, 0);
+  const isTextPrice = pricing.isText;
   const displayPrice = isTextPrice
-    ? price
+    ? pricing.originalPrice
     : (isOwner ? pricing.originalPrice : pricing.buyerBasePrice);
 
   const renderCategoryChip = (label, key) => {
@@ -81,12 +81,12 @@ const ServiceHeader = ({
         {title}
       </h1>
 
-      {price === "تطوع" ? (
+      {displayPrice === "تطوع" ? (
         <div className="flex items-center justify-between md:hidden mb-4 p-4 bg-blue-50 rounded-xl border border-blue-100">
           <span className="font-bold text-blue-700">نوع الخدمة</span>
           <span className="text-xl font-bold text-blue-700">🤝 (تطوع) مجانية</span>
         </div>
-      ) : price === "التواصل اولا" ? (
+      ) : isTextPrice ? (
         <div className="flex items-center justify-between md:hidden mb-4 p-4 bg-amber-50 rounded-xl border border-amber-100">
           <span className="font-bold text-amber-700">سعر الخدمة</span>
           <span className="text-xl font-bold text-amber-700">💬 التواصل أولاً</span>

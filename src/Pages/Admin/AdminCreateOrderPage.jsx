@@ -393,7 +393,16 @@ const AdminCreateOrderPage = () => {
                       تفاصيل الخدمة
                     </h3>
                     <p className="text-lg font-bold text-gray-900">{service?.title}</p>
-                    {service?.price && <p className="text-sm font-bold text-blue-600 mt-2">السعر الأصلي: {service.price} ر.س</p>}
+                    {service?.price && (
+                      <p className="text-sm font-bold text-blue-600 mt-2">
+                        السعر الأصلي:{" "}
+                        {service.price === "تطوع"
+                          ? "تطوع (مجانية)"
+                          : isNaN(Number(service.price)) || Number(service.price) <= 0
+                            ? "التواصل أولاً"
+                            : `${service.price} ر.س`}
+                      </p>
+                    )}
                   </div>
                   
                   <div className="mt-6 pt-6 border-t border-gray-200">
