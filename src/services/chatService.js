@@ -42,6 +42,30 @@ const chatService = {
   ) => {
     if (!text && !content) return;
 
+    const timestamp = nowIso();
+
+    // Ensure the parent chat row exists BEFORE inserting into messages
+    // (Required by messages.chat_id FK and messages_insert_participants RLS policy)
+    const { data: existingChat, error: checkErr } = await supabase
+      .from("chats")
+      .select("id, participants")
+      .eq("id", chatId)
+      .maybeSingle();
+    if (checkErr) throw checkErr;
+
+    if (!existingChat) {
+      const { error: createErr } = await supabase.from("chats").insert({
+        id: chatId,
+        participants: [senderId, receiverId],
+        last_message: "",
+        last_updated: timestamp,
+        updated_at: timestamp,
+        created_at: timestamp,
+      });
+      // Ignore duplicate key race condition if created concurrently
+      if (createErr && createErr.code !== "23505") throw createErr;
+    }
+
     // Prefer Storage URLs over huge base64; keep content as-is if already a URL
     const messageId = newId();
     const readBy = [senderId];
@@ -73,9 +97,7 @@ const chatService = {
     else if (type === "video") previewText = text ? "🎥 " + text : "🎥 فيديو";
     else if (type === "image") previewText = text ? "📷 " + text : "📷 صورة";
 
-    await supabase.from("chats").upsert({
-      id: chatId,
-      participants: [senderId, receiverId],
+    const chatUpdatePayload = {
       last_message: previewText,
       last_message_sender_id: senderId,
       last_message_read: false,
@@ -84,7 +106,16 @@ const chatService = {
       reminder_24h_sent: false,
       reminder_48h_sent: false,
       unanswered_reminder_count: 0,
-    });
+    };
+    if (!existingChat?.participants?.length) {
+      chatUpdatePayload.participants = [senderId, receiverId];
+    }
+
+    const { error: chatErr } = await supabase
+      .from("chats")
+      .update(chatUpdatePayload)
+      .eq("id", chatId);
+    if (chatErr) throw chatErr;
 
     sendNewMessageNotification(
       senderId,
@@ -231,6 +262,14 @@ const chatService = {
   markChatMessagesAsRead: async (chatId, userId) => {
     if (!chatId || !userId) return;
     try {
+      // Skip updates if the chat record has not been created yet (brand-new thread)
+      const { data: chatRow } = await supabase
+        .from("chats")
+        .select("id")
+        .eq("id", chatId)
+        .maybeSingle();
+      if (!chatRow) return;
+
       const { data: unread } = await supabase
         .from("messages")
         .select("id, read_by")
